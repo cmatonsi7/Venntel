@@ -1,0 +1,1125 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Venntel: reliable, honest internet for Cape Town. Fibre, LTE, 5G and fixed wireless, installed by local technicians.">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Venntel Internet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, confident local business website, pitched to win the client
+   IDEA a Cape Town sunset over Table Mountain, the city lit up and connected
+   PICTURE illustrated skyline: Lion's Head, Table Mountain with its tablecloth, city lights, a pulsing tower, a fibre line with a travelling light
+   COLOUR warm white ground, deep indigo ink, sunset coral leads, sun yellow accent; dusk at night
+   TYPE Plus Jakarta Sans 800 display + Plus Jakarta Sans text
+   LAYOUT full-bleed hero with title and coverage search in the sky; phone stacks title, search, mountain */
+:root{color-scheme:light dark;
+--bg:light-dark(#faf9f6,#141412);
+--ink:light-dark(#1f1e1b,#f1efe9);
+--muted:light-dark(#69655c,#aaa59a);
+--line:light-dark(#e4e0d7,#2e2c27);
+--panel:light-dark(#f1eee7,#1e1d1a);
+--panel2:light-dark(#f4f2ed,#1a1916);
+--coral:light-dark(#5b6838,#b9c483);
+--coral-ink:light-dark(#ffffff,#171713);
+--indigo:light-dark(#3d3b36,#d3cdc0);
+--deep:light-dark(#22211e,#0d0d0b);
+--sun:#cdb57e;
+--ok:light-dark(#3d7a4c,#7fcb94);
+--sky1:light-dark(#f8f6f1,#121210);
+--sky2:light-dark(#ede8de,#1f1e1a);
+--sky3:light-dark(#dacfba,#463f32);
+--m1:light-dark(#d2cbbd,#33312b);
+--m2:light-dark(#918a7d,#25231f);
+--m3:light-dark(#393732,#151412);
+--sea:light-dark(#2c2a26,#0b0b0a);
+--cloud:light-dark(#ffffff,#bdb7aa);
+--shadow:0 1px 2px rgba(31,30,27,.06),0 8px 24px -12px rgba(31,30,27,.22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
+h1{font-size:clamp(38px,6vw,68px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lede{font-size:18px;color:var(--muted);max-width:60ch}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.sechead p{max-width:52ch;color:var(--muted)}
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.03em;white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:var(--coral);color:var(--coral-ink);display:grid;place-items:center}
+.logo small{font-weight:600;font-size:13px;color:var(--muted);letter-spacing:0}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px;color:var(--muted);transition:background .2s,color .2s}
+nav.main a:hover{color:var(--ink);background:var(--panel2)}
+nav.main a.on{color:var(--ink);background:var(--panel)}
+.iconbtn{position:relative;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;cursor:pointer;transition:transform .15s,border-color .2s}
+.iconbtn:hover{border-color:var(--coral)}
+.iconbtn:active{transform:scale(.95)}
+.badge{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--coral);color:var(--coral-ink);font-size:12px;font-weight:700;display:grid;place-items:center}
+.badge.pop{animation:pop .4s}
+@keyframes pop{50%{transform:scale(1.35)}}
+#menuBtn{display:none}
+@media(max-width:980px){nav.main{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px;margin:0}nav.main.open{display:flex}nav.main a{font-size:17px;padding:12px 14px}#menuBtn{display:grid;margin-left:auto}.top .wrap{gap:10px}}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--coral);color:var(--coral-ink);box-shadow:0 6px 18px -8px var(--coral)}
+.btn.primary:hover{background:color-mix(in srgb,var(--coral) 88%,#000)}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.dark{background:var(--deep);color:#fff}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
+.btn.block{width:100%}
+.btn:focus-visible,.iconbtn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+/* page transition */
+#app>section:first-child,#app>.page{animation:enter .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}}
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:clamp(660px,88svh,860px)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .inner{position:relative;max-width:1240px;margin:0 auto;padding:clamp(40px,5vw,72px) max(5vw,16px) 0}
+.herocta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.herocta .btn{min-height:54px;padding:0 26px;font-size:17px}
+.herocta .btn.ghost{background:color-mix(in srgb,var(--bg) 70%,transparent);border-color:color-mix(in srgb,var(--ink) 25%,transparent)}
+.heroticks{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;font-weight:600}
+.heroticks li{display:flex;gap:6px;align-items:center}
+.heroticks svg{color:var(--coral)}
+.hero h1{max-width:15ch}
+@media(max-width:600px){.heroticks{display:none}.herocta .btn{min-height:50px;padding:0 18px;font-size:16px}}
+@media(min-aspect-ratio:5/4){.land{transform:translateY(70px)}}
+@media(min-aspect-ratio:16/9){.land{transform:translateY(110px)}}
+.hero h1{max-width:13ch;color:var(--ink)}
+.hero .lede{color:var(--ink);opacity:.85;margin-top:18px;max-width:46ch}
+.search{margin-top:28px;display:flex;gap:8px;background:var(--bg);border-radius:20px;padding:8px;box-shadow:0 20px 50px -20px rgba(31,30,27,.35);max-width:560px;border:1px solid var(--line);position:relative}
+.search input{flex:1;border:0;background:transparent;font-size:17px;padding:0 10px 0 6px;outline:none;min-height:48px}
+.search .pin{display:grid;place-items:center;padding-left:8px;color:var(--coral)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.chip{border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:color-mix(in srgb,var(--bg) 60%,transparent);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s}
+.chip:hover{background:var(--bg)}
+.chips span{font-size:14px;color:var(--ink);opacity:.8}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;z-index:5}
+.sugg button{display:flex;justify-content:space-between;width:100%;text-align:left;padding:12px 16px;background:none;border:0;cursor:pointer;font-size:15px;gap:12px}
+.sugg button:hover,.sugg button.act{background:var(--panel)}
+.sugg small{color:var(--muted)}
+.ring{transform-box:view-box;transform-origin:1470px 640px;animation:ping 3.2s ease-out infinite}
+.ring:nth-of-type(2){animation-delay:1.05s}.ring:nth-of-type(3){animation-delay:2.1s}
+@keyframes ping{from{transform:scale(.2);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.twinkle{animation:tw 4s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* tech strip */
+.techs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tech{border-radius:24px;padding:24px;background:var(--panel);text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s}
+.tech:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tech .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--bg);color:var(--coral)}
+.tech p{color:var(--muted);font-size:15px}
+.tech .from{margin-top:auto;font-weight:700;padding-top:8px}
+.tech .from b{font-size:26px;letter-spacing:-.02em}
+@media(max-width:980px){.techs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.techs{grid-template-columns:minmax(0,1fr)}}
+/* tabs + plans */
+.tabs{display:inline-flex;background:var(--panel2);padding:5px;border-radius:999px;gap:4px;flex-wrap:wrap}
+.tabs button{border:0;background:none;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;color:var(--muted);transition:background .2s,color .2s}
+.tabs button.on{background:var(--bg);color:var(--ink);box-shadow:var(--shadow)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.plan{border:1.5px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px;background:var(--bg);position:relative;transition:transform .25s,border-color .25s,box-shadow .25s}
+.plan:hover{transform:translateY(-4px);border-color:var(--coral);box-shadow:var(--shadow)}
+.plan.hot{border-color:var(--coral)}
+.plan .tag{position:absolute;top:-12px;left:20px;background:var(--sun);color:#2b1f00;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+.plan .speed{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.plan .speed small{font-size:17px;font-weight:700;margin-left:4px}
+.plan .sub{color:var(--muted);font-size:14px;margin-top:4px}
+.plan .price{font-size:30px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.plan .price small{font-size:15px;color:var(--muted);font-weight:600}
+.plan ul,.ticks{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:15px}
+.plan li,.ticks li{display:flex;gap:10px;align-items:flex-start}
+.plan li svg,.ticks li svg{flex:none;margin-top:3px;color:var(--ok)}
+.plan .btn{margin-top:auto}
+.note{font-size:13px;color:var(--muted)}
+/* split feature */
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.deepband{background:var(--deep);color:#fff}
+.deepband .lede{color:#cfcabf}
+.deepband .ticks li svg{color:var(--sun)}
+.art{border-radius:28px;overflow:hidden;background:var(--panel);aspect-ratio:4/3;position:relative}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.step{padding:28px;border-radius:24px;background:var(--panel2)}
+.step .ic{width:48px;height:48px;border-radius:14px;background:var(--coral);color:var(--coral-ink);display:grid;place-items:center;margin-bottom:18px}
+.step p{color:var(--muted);margin-top:8px;font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+/* shop */
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.prod{border-radius:24px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;background:var(--bg);transition:transform .25s,box-shadow .25s}
+.prod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.prod .pic{aspect-ratio:4/3;background:var(--panel);position:relative;cursor:pointer;border:0;padding:0;display:block;width:100%}
+.prod .pic svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .4s}
+.prod:hover .pic svg{transform:scale(1.05)}
+.prod .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.prod .cat{font-size:13px;color:var(--muted);font-weight:600}
+.prod h3{font-size:17px}
+.prod .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+.prod .price{font-weight:800;font-size:20px;white-space:nowrap}
+.prod .was{text-decoration:line-through;color:var(--muted);font-size:14px;font-weight:500;margin-left:6px}
+.pbadge{position:absolute;top:12px;left:12px;background:var(--deep);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.shopbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:24px}
+.field{display:grid;gap:6px}
+.field label{font-weight:600;font-size:14px}
+.input,select.input,textarea.input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);padding:10px 14px;font-size:16px;transition:border-color .2s}
+.input:focus{border-color:var(--coral);outline:none}
+textarea.input{min-height:120px;resize:vertical}
+.input.bad{border-color:#d92d20}
+.err{color:#d92d20;font-size:13px;min-height:0}
+/* page hero (inner pages) */
+.phero{background:linear-gradient(180deg,var(--sky1),var(--sky2));margin-top:0}
+.phero .lede{margin-top:14px;color:var(--ink);opacity:.8}
+.phero h1{font-size:clamp(36px,5vw,56px);max-width:18ch}
+/* coverage */
+.cov{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.result{border-radius:28px;border:1px solid var(--line);padding:clamp(20px,3vw,36px);background:var(--bg);box-shadow:var(--shadow)}
+.avail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.av{border-radius:18px;padding:16px;background:var(--panel2);display:grid;gap:6px}
+.av.yes{background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+.av .st{font-weight:700;font-size:14px;display:flex;align-items:center;gap:6px}
+.av.yes .st{color:var(--ok)}
+.av.no .st{color:var(--muted)}
+.av small{color:var(--muted);font-size:13px}
+.bars{display:inline-flex;gap:3px;align-items:end;height:16px}
+.bars i{width:5px;border-radius:2px;background:var(--line)}
+.bars i.f{background:var(--ok)}
+@media(max-width:760px){.avail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td.c,th.c{text-align:center}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ok)}
+.dot.n{background:transparent;border:2px solid var(--line)}
+.linkbtn{background:none;border:0;padding:0;font-weight:700;color:var(--coral);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 4px}}
+/* faq */
+details.q{border-bottom:1px solid var(--line)}
+details.q summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:700;font-size:17px;position:relative}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;font-weight:500;color:var(--coral);transition:transform .25s}
+details.q[open] summary::after{transform:rotate(45deg)}
+details.q .a{padding:0 0 20px;color:var(--muted);max-width:70ch}
+details.q[open] .a{animation:enter .35s}
+.faqgrid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start}
+.faqnav{position:sticky;top:96px;display:grid;gap:4px}
+.faqnav button{text-align:left;border:0;background:none;padding:10px 14px;border-radius:12px;font-weight:600;cursor:pointer;color:var(--muted)}
+.faqnav button.on{background:var(--panel);color:var(--ink)}
+@media(max-width:860px){.faqgrid{grid-template-columns:minmax(0,1fr);gap:16px}.faqnav{position:static;display:flex;flex-wrap:wrap}}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.formgrid .full{grid-column:1/-1}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.formgrid{grid-template-columns:minmax(0,1fr)}}
+.card{border-radius:24px;background:var(--panel2);padding:24px}
+.cline{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.cline:last-child{border:0}
+.cline .ic{width:40px;height:40px;border-radius:12px;background:var(--bg);display:grid;place-items:center;color:var(--coral);flex:none}
+.cline small{display:block;color:var(--muted);font-size:13px}
+.okbox{border-radius:20px;padding:20px;background:color-mix(in srgb,var(--ok) 12%,var(--bg));border:1px solid color-mix(in srgb,var(--ok) 40%,transparent)}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(20,20,18,.5);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:90;transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-right:env(safe-area-inset-right,0px)}
+.drawer.on{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.drawer .items{flex:1;overflow:auto;padding:8px 24px}
+.drawer footer{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:10px}
+.ci{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ci .th{width:64px;height:64px;border-radius:14px;background:var(--panel);position:relative;overflow:hidden}
+.ci .th svg{position:absolute;inset:0;width:100%;height:100%}
+.ci b{font-size:15px;display:block}
+.ci small{color:var(--muted);font-size:13px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;margin-top:6px}
+.qty button{width:32px;height:32px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.qty span{min-width:22px;text-align:center;font-weight:700;font-size:14px}
+.sumrow{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.sumrow.big{font-size:19px;font-weight:800}
+.sumrow span:last-child{white-space:nowrap}
+/* checkout */
+.checkout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
+.checkout aside{position:sticky;top:96px}
+@media(max-width:900px){.checkout{grid-template-columns:minmax(0,1fr)}.checkout aside{position:static}}
+.fs{border:0;padding:0;margin:0 0 32px}
+.fs legend{font-weight:800;font-size:20px;margin-bottom:16px;padding:0}
+.paygrid{display:grid;gap:10px}
+.payopt{display:flex;gap:14px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:border-color .2s,background .2s}
+.payopt:has(input:checked){border-color:var(--coral);background:var(--panel)}
+.payopt input{accent-color:var(--coral);width:20px;height:20px}
+.payopt small{display:block;color:var(--muted);font-size:13px}
+.overlay{position:fixed;inset:0;z-index:120;background:rgba(20,20,18,.6);display:grid;place-items:center;padding:16px}
+.overlay .box{background:var(--bg);border-radius:24px;padding:32px;max-width:400px;width:100%;text-align:center;display:grid;gap:14px;justify-items:center}
+.spin{width:44px;height:44px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--coral);animation:sp 0.9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.modal{background:var(--bg);border-radius:28px;max-width:760px;width:100%;max-height:90svh;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:left;animation:enter .35s}
+.modal .pic{position:relative;background:var(--panel);min-height:280px}
+.modal .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.modal .body{padding:28px;display:grid;gap:14px;align-content:start}
+@media(max-width:640px){.modal{grid-template-columns:minmax(0,1fr)}.modal .pic{min-height:220px}}
+/* toast */
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,220%);visibility:hidden;background:var(--deep);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;z-index:130;transition:transform .35s cubic-bezier(.2,.7,.2,1);display:flex;gap:10px;align-items:center;max-width:calc(100% - 32px)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+/* chat */
+.chatfab{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;width:60px;height:60px;border-radius:50%;border:0;background:var(--coral);color:var(--coral-ink);cursor:pointer;display:grid;place-items:center;box-shadow:0 12px 30px -10px var(--coral);transition:transform .2s}
+.chatfab:hover{transform:scale(1.06)}
+.chat{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(92px + env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 32px));height:min(560px,calc(100svh - 130px));background:var(--bg);border-radius:24px;box-shadow:0 30px 80px -20px rgba(20,20,18,.55);z-index:75;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);transform-origin:bottom right;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.chat.off{transform:scale(.85);opacity:0;pointer-events:none}
+.chat header{background:var(--deep);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}
+.chat header .av2{width:38px;height:38px;border-radius:12px;background:var(--coral);color:var(--coral-ink);display:grid;place-items:center}
+.chat header small{display:block;opacity:.75;font-size:13px}
+.chat header button{margin-left:auto;background:none;border:0;color:#fff;cursor:pointer;width:36px;height:36px;display:grid;place-items:center}
+.msgs{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--panel2)}
+.msg{max-width:85%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45;animation:enter .3s}
+.msg.bot{background:var(--bg);border-bottom-left-radius:6px;align-self:flex-start}
+.msg.me{background:var(--coral);color:var(--coral-ink);border-bottom-right-radius:6px;align-self:flex-end}
+.msg a,.msg .linkbtn{color:var(--coral)}
+.typing{display:inline-flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:bl 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.2}}
+.quick{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px 0;background:var(--bg)}
+.quick button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.quick button:hover{border-color:var(--coral)}
+.chat form{display:flex;gap:8px;padding:12px;background:var(--bg)}
+.chat form input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;font-size:16px;background:var(--bg)}
+/* footer */
+footer.site{background:var(--deep);color:#cfcabf}
+footer.site .cols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
+footer.site h4{color:#fff;margin:0 0 12px;font-size:15px}
+footer.site a{display:block;text-decoration:none;padding:4px 0;font-size:15px}
+footer.site a:hover{color:#fff}
+footer.site .logo{color:#fff}
+footer.site .base{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+@media(max-width:860px){footer.site .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cta{border-radius:32px;background:var(--coral);color:var(--coral-ink);padding:clamp(28px,5vw,56px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta p{opacity:.9;margin-top:10px;max-width:48ch}
+.cta .btn.dark{position:relative}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(32px,5vw,64px);border-bottom:1px solid var(--line)}
+.svc:nth-child(even) .art{order:2}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}.svc:nth-child(even) .art{order:0}}
+.pricelist{display:grid;gap:0;margin-top:16px}
+.pricelist div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.pricelist b{white-space:nowrap}
+.timeline{display:grid;gap:0;border-left:3px solid var(--coral);padding-left:24px}
+.timeline div{padding-bottom:24px;position:relative}
+.timeline div::before{content:"";position:absolute;left:-33px;top:4px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--coral)}
+.timeline b{display:block;font-size:18px}
+.timeline p{color:var(--muted)}
+.samp{display:inline-block;font-size:13px;font-weight:600;background:var(--panel);color:var(--muted);padding:3px 10px;border-radius:999px}
+@media(max-width:480px){.hide-sm{display:none}}
+.empty{text-align:center;padding:48px 16px;display:grid;gap:14px;justify-items:center}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home" id="logo"></a>
+    <nav class="main" id="nav"></nav>
+    <button class="iconbtn" id="menuBtn" aria-label="Menu"></button>
+    <button class="iconbtn" id="cartBtn" aria-label="Open cart"></button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="site band" id="footer"></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart"></aside>
+
+<button class="chatfab" id="chatFab" aria-label="Open help chat"></button>
+<section class="chat off" id="chat" aria-label="Help chat">
+  <header><div class="av2" id="chatAv"></div><div><b id="chatName">Assistant</b><small>Usually replies instantly</small></div><button id="chatClose" aria-label="Close chat"></button></header>
+  <div class="msgs" id="msgs"></div>
+  <div class="quick" id="quick"></div>
+  <form id="chatForm"><input id="chatIn" placeholder="Ask about plans, coverage, installs…" autocomplete="off"><button class="iconbtn" aria-label="Send" id="chatSend"></button></form>
+</section>
+
+<div class="toast" id="toast"></div>
+<div id="layer"></div>
+
+<script>
+{
+/* ============================================================
+   CONFIG: everything client-specific lives here.
+   Swap the name, contacts, logo and payment provider in one spot.
+   ============================================================ */
+const CONFIG = {
+  brand: {
+    name: "Venntel",
+    descriptor: "Internet",
+    logoSvg: null,               // paste the client's SVG logo markup here when it arrives
+    phone: "+27 68 617 0738",
+    whatsapp: "+27 68 617 0738",
+    email: "hello@venntel.co.za",
+    address: "Unit 4, 12 Albert Road, Woodstock, Cape Town, 7925",
+    hours: "Mon to Fri 8:00 to 17:00, Sat 9:00 to 13:00",
+    regNo: "Reg. 2026/000000/07"
+  },
+  payments: { provider: "mock" },  // "mock" | "payfast" | "yoco" (see Payments below)
+  delivery: { fee: 99, freeOver: 1500 },
+  currency: "R"
+};
+const B = CONFIG.brand;
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => CONFIG.currency + Math.round(n).toLocaleString('en-ZA').replace(/ /g,' ');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const norm = s => s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d } catch(e){ return d } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)) } catch(e){} }
+};
+
+/* ---------- icons ---------- */
+const P = {
+  fibre:'<path d="M3 12h4l2-6 4 12 2-6h6"/>',
+  lte:'<path d="M5 20V10M10 20V6M15 20v-8M20 20V3"/>',
+  g5:'<path d="M12 20v-7"/><circle cx="12" cy="11" r="2"/><path d="M8.5 7.5a5 5 0 0 0 0 7M15.5 7.5a5 5 0 0 1 0 7M5.6 4.6a9 9 0 0 0 0 12.8M18.4 4.6a9 9 0 0 1 0 12.8"/>',
+  wireless:'<path d="M4 9a12 12 0 0 1 16 0M7 12.5a7 7 0 0 1 10 0M10 16a2.6 2.6 0 0 1 4 0"/><circle cx="12" cy="19" r="1"/>',
+  tool:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.5-.5-.5-2.5z"/>',
+  bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+  shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  cart:'<path d="M3 4h2l2.5 11h11L21 7H6.2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/>',
+  chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>',
+  check:'<path d="m5 12 5 5 9-10"/>',
+  pin:'<path d="M12 21s7-6.1 7-11.5a7 7 0 0 0-14 0C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  phone:'<path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 12l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  close:'<path d="M6 6l12 12M18 6 6 18"/>',
+  menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  minus:'<path d="M5 12h14"/>',
+  trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  send:'<path d="M4 12 20 4l-6 16-3-7z"/>',
+  home:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',
+  building:'<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2"/>',
+  whatsapp:'<path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/>'
+};
+const ic = (n, s=22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
+
+/* ---------- data: plans (typical SA market prices, VAT incl.) ---------- */
+const PLANS = {
+  fibre: [
+    {id:'f25', name:'Fibre 25', speed:25, up:25, price:399, setup:0},
+    {id:'f50', name:'Fibre 50', speed:50, up:50, price:599, setup:0},
+    {id:'f100', name:'Fibre 100', speed:100, up:100, price:799, setup:0, hot:'Most popular'},
+    {id:'f200', name:'Fibre 200', speed:200, up:100, price:999, setup:0},
+    {id:'f500', name:'Fibre 500', speed:500, up:250, price:1199, setup:0},
+    {id:'f1000', name:'Fibre 1 Gig', speed:1000, up:500, price:1499, setup:0}
+  ],
+  lte: [
+    {id:'l10', name:'LTE Uncapped Lite', speed:10, price:399, setup:0, data:'Uncapped, fair use 300 GB'},
+    {id:'l20', name:'LTE Uncapped Standard', speed:20, price:549, setup:0, data:'Uncapped, fair use 500 GB', hot:'Best value'},
+    {id:'l30', name:'LTE Uncapped Pro', speed:30, price:699, setup:0, data:'Uncapped, fair use 700 GB'}
+  ],
+  g5: [
+    {id:'g50', name:'5G Home 50', speed:50, price:549, setup:0, data:'Uncapped, fair use 600 GB'},
+    {id:'g100', name:'5G Home 100', speed:100, price:749, setup:0, data:'Uncapped, fair use 1 TB', hot:'Most popular'},
+    {id:'gmax', name:'5G Unlimited', speed:200, price:999, setup:0, data:'Truly unlimited, best-effort to 200 Mbps'}
+  ],
+  wireless: [
+    {id:'w10', name:'Air 10', speed:10, up:10, price:449, setup:1499},
+    {id:'w25', name:'Air 25', speed:25, up:25, price:649, setup:1499, hot:'Most popular'},
+    {id:'w50', name:'Air 50', speed:50, up:50, price:899, setup:1499}
+  ]
+};
+const TECH = {
+  fibre:{label:'Fibre', icon:'fibre', blurb:'The fastest, most stable line into your home or office. Uncapped and unshaped.', perks:['Free installation and router','Month-to-month, no contract','Symmetrical speeds on most networks']},
+  lte:{label:'LTE', icon:'lte', blurb:'No cables, no trenching. Plug in a router and go live the same day on MTN or Vodacom.', perks:['Up and running in a day','Choose MTN or Vodacom','Take it with you when you move']},
+  g5:{label:'5G', icon:'g5', blurb:'Fibre-like speed over the air in areas with 5G towers. Perfect for streaming homes.', perks:['Speeds up to 200 Mbps','Low latency for gaming and calls','No trenching or line rental']},
+  wireless:{label:'Fixed wireless', icon:'wireless', blurb:'A dedicated radio link from our towers to your roof, for places fibre has not reached yet.', perks:['Uncapped and unshaped','Professional rooftop install','Great for farms and estates']}
+};
+const allPlans = Object.entries(PLANS).flatMap(([t, l]) => l.map(p => ({...p, tech:t})));
+const planById = id => allPlans.find(p => p.id === id);
+
+/* ---------- data: shop ---------- */
+const CATS = {routers:'Routers', mesh:'Mesh Wi-Fi', network:'Networking', power:'Backup power', install:'Installation services'};
+const PRODUCTS = [
+  {id:'cudy-wr3000', name:'Cudy WR3000 Gigabit WiFi 6 Router', cat:'routers', art:'router', price:799, blurb:'Wi-Fi 6 dual-band router with gigabit ports. Handles faster fibre lines and lots of devices at once.', badge:'Wi-Fi 6'},
+  {id:'cudy-ac1200', name:'Cudy AC1200 Gigabit WiFi Router', cat:'routers', art:'router', price:599, blurb:'Dual-band AC1200 router with gigabit ports. A dependable everyday router for fibre homes.', badge:'Bestseller'},
+  {id:'cudy-m1200-1', name:'Cudy Whole Home Mesh, Fast Ethernet M1200 (1-pack)', cat:'mesh', art:'mesh1', price:595, blurb:'AC1200 mesh unit with Fast Ethernet ports. Add it to extend Wi-Fi into rooms your router does not reach.'},
+  {id:'cudy-m1300-1', name:'Cudy Whole Home Mesh, Gigabit M1300 (1-pack)', cat:'mesh', art:'mesh1', price:699, blurb:'AC1200 mesh unit with gigabit ports for full fibre speed over cable.'},
+  {id:'cudy-m1300-2', name:'Cudy Whole Home Mesh, Gigabit M1300 (2-pack)', cat:'mesh', art:'mesh2', price:1299, blurb:'Two gigabit mesh units for seamless Wi-Fi across a medium home or a double-storey.', badge:'Popular'},
+  {id:'cudy-m1300-3', name:'Cudy Whole Home Mesh, Gigabit M1300 (3-pack)', cat:'mesh', art:'mesh', price:1899, blurb:'Three gigabit mesh units to blanket larger homes and gardens with one Wi-Fi network.'},
+  {id:'cudy-switch5', name:'Cudy 5 Port Gigabit Switch', cat:'network', art:'switch', price:235, blurb:'Five gigabit ports to wire up TVs, consoles and PCs for the most stable connection.'},
+  {id:'micro-ups', name:'Micro UPS 17W', cat:'power', art:'ups', price:299, was:599, blurb:'Ultralan Micro DC UPS that keeps your router and fibre box running through load-shedding.', badge:'On sale'},
+  {id:'inst-router', name:'Router setup & Wi-Fi optimisation', cat:'install', art:'tool', price:499, blurb:'A technician sets up your router, secures your network and finds the best spot for coverage.'},
+  {id:'inst-lte', name:'Outdoor LTE antenna installation', cat:'install', art:'tool', price:950, blurb:'Mounting, cabling, tower alignment and signal test. Excludes antenna.'},
+  {id:'inst-mast', name:'Mast and radio installation', cat:'install', art:'tool', price:1499, blurb:'Roof or wall mast, radio alignment, weatherproofing and cable routing.'},
+  {id:'inst-mesh', name:'Mesh Wi-Fi install (whole home)', cat:'install', art:'tool', price:650, blurb:'Placement survey and setup of up to three mesh units, with a speed test in every room.'}
+];
+const prodById = id => PRODUCTS.find(p => p.id === id);
+
+/* ---------- data: coverage (DUMMY, replace with real network data or API) ---------- */
+// f: fibre networks, l: LTE strength 1-4, g: 5G, w: fixed wireless
+const AREAS = [
+ ['Sea Point','Atlantic Seaboard',['Vumatel','Openserve','Octotel'],4,1,0],
+ ['Green Point','Atlantic Seaboard',['Vumatel','Openserve'],4,1,0],
+ ['Camps Bay','Atlantic Seaboard',['Octotel'],3,0,1],
+ ['Hout Bay','Atlantic Seaboard',['Vumatel'],3,0,1],
+ ['Gardens','City Bowl',['Vumatel','Openserve','Frogfoot'],4,1,0],
+ ['Tamboerskloof','City Bowl',['Vumatel','Octotel'],4,1,0],
+ ['Woodstock','City Bowl',['Openserve','Frogfoot'],4,1,0],
+ ['Observatory','Southern Suburbs',['Vumatel','Openserve','Octotel'],4,1,0],
+ ['Rondebosch','Southern Suburbs',['Vumatel','Octotel','Openserve'],4,1,0],
+ ['Newlands','Southern Suburbs',['Octotel','Vumatel'],4,1,0],
+ ['Claremont','Southern Suburbs',['Vumatel','Openserve','Frogfoot'],4,1,0],
+ ['Kenilworth','Southern Suburbs',['Octotel','Openserve'],4,1,0],
+ ['Wynberg','Southern Suburbs',['Openserve'],3,1,0],
+ ['Plumstead','Southern Suburbs',['Octotel'],3,0,0],
+ ['Constantia','Southern Suburbs',['Octotel'],3,0,1],
+ ['Tokai','Southern Suburbs',['Vumatel'],3,0,1],
+ ['Muizenberg','False Bay',['Openserve'],3,0,1],
+ ['Fish Hoek','False Bay',['Openserve'],3,0,1],
+ ['Noordhoek','South Peninsula',[],2,0,1],
+ ["Simon's Town",'South Peninsula',[],2,0,1],
+ ['Pinelands','Northern Suburbs',['Openserve','Octotel'],4,1,0],
+ ['Athlone','Cape Flats',['Openserve'],3,1,0],
+ ['Mitchells Plain','Cape Flats',['Openserve'],3,1,1],
+ ['Khayelitsha','Cape Flats',[],3,1,1],
+ ['Goodwood','Northern Suburbs',['Openserve','Frogfoot'],3,1,0],
+ ['Parow','Northern Suburbs',['Openserve'],3,1,0],
+ ['Bellville','Northern Suburbs',['Vumatel','Openserve','Frogfoot'],4,1,0],
+ ['Durbanville','Northern Suburbs',['Vumatel','Octotel'],3,1,1],
+ ['Brackenfell','Northern Suburbs',['Vumatel','Openserve'],3,0,1],
+ ['Kuils River','Northern Suburbs',['Openserve'],3,0,1],
+ ['Kraaifontein','Northern Suburbs',['Openserve'],3,0,1],
+ ['Milnerton','West Coast',['Vumatel','Openserve'],4,1,0],
+ ['Table View','West Coast',['Vumatel','Openserve','Octotel'],4,1,0],
+ ['Parklands','West Coast',['Vumatel'],3,1,0],
+ ['Blouberg','West Coast',['Vumatel','Octotel'],3,1,1],
+ ['Melkbosstrand','West Coast',['Octotel'],2,0,1],
+ ['Somerset West','Helderberg',['Vumatel','Openserve'],3,1,1],
+ ['Strand','Helderberg',['Openserve'],3,0,1],
+ ["Gordon's Bay",'Helderberg',[],2,0,1],
+ ['Stellenbosch','Winelands',['Vumatel','Openserve','Frogfoot'],3,1,1]
+].map(([name, region, f, l, g, w]) => ({name, region, fibre:f, lte:l, g5:!!g, wireless:!!w, key:norm(name)}));
+
+function findArea(q){
+  const n = norm(q); if(!n) return null;
+  return AREAS.find(a => a.key === n) || AREAS.find(a => a.key.startsWith(n)) || AREAS.find(a => n.includes(a.key)) || (n.length > 2 && AREAS.find(a => a.key.includes(n))) || null;
+}
+function lev(a, b){ const d = Array.from({length:a.length+1}, (_, i) => [i]); for(let j=1;j<=b.length;j++) d[0][j]=j;
+  for(let i=1;i<=a.length;i++) for(let j=1;j<=b.length;j++) d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)); return d[a.length][b.length]; }
+const closest = (q, k=3) => AREAS.map(a => [lev(norm(q), a.key), a]).sort((x, y) => x[0]-y[0]).slice(0, k).map(x => x[1]);
+const plansFor = a => [...(a.fibre.length ? PLANS.fibre.map(p=>({...p,tech:'fibre'})) : []), ...(a.g5 ? PLANS.g5.map(p=>({...p,tech:'g5'})) : []), ...PLANS.lte.map(p=>({...p,tech:'lte'})), ...(a.wireless ? PLANS.wireless.map(p=>({...p,tech:'wireless'})) : [])];
+const techAvail = a => ({fibre:a.fibre.length>0, g5:a.g5, lte:true, wireless:a.wireless});
+
+/* ---------- data: FAQ (also powers the chatbot) ---------- */
+const FAQ = [
+ {cat:'Getting connected', q:'How long does fibre installation take?', a:'Once your order is confirmed, most fibre installs happen within 5 to 10 working days. If your home already has an active fibre box (ONT), we can usually switch you over in 2 to 3 working days.', k:'fibre install installation long how days time wait activate'},
+ {cat:'Getting connected', q:'Do I need to be home for the installation?', a:'Yes, someone over 18 needs to be home for the 1 to 3 hour visit so the technician can confirm where the fibre box and router go.', k:'home installation present someone adult visit technician'},
+ {cat:'Getting connected', q:'How do I know if my area is covered?', a:'Use the coverage checker. Type your suburb and we show every technology and plan available there. You can also send us your street address and we confirm it for your exact building.', k:'coverage area covered suburb available check address where'},
+ {cat:'Getting connected', q:'Can I keep my current router?', a:'Usually yes. Fibre works with most Wi-Fi routers that have a WAN port. LTE and 5G need a router that takes a SIM card. Our team will check compatibility for free.', k:'router own keep existing compatible bring'},
+ {cat:'Plans & billing', q:'Are there any contracts?', a:'No. All home plans are month-to-month. You can upgrade any time and cancel with one calendar month\'s notice.', k:'contract cancel cancellation notice month to month commitment lock'},
+ {cat:'Plans & billing', q:'Is the fibre really uncapped?', a:'Yes. Fibre plans are uncapped and unshaped with no fair-use policy. LTE and 5G plans are uncapped with a fair-use threshold, after which speeds may be reduced until month end.', k:'uncapped capped data limit unlimited fair use throttle shaped'},
+ {cat:'Plans & billing', q:'How do I pay?', a:'Pay your first month and any hardware by card or instant EFT at checkout. After that we bill monthly by debit order on the 1st, pro-rated for your first month.', k:'pay payment debit order card eft billing invoice method'},
+ {cat:'Plans & billing', q:'Can I upgrade or downgrade my plan?', a:'Upgrades take effect within 24 hours. Downgrades apply from the 1st of the next month. Just ask us on WhatsApp or email.', k:'upgrade downgrade change plan speed faster'},
+ {cat:'Plans & billing', q:'What is the difference between fibre, LTE, 5G and fixed wireless?', a:'Fibre is a physical cable and the fastest, most stable option. LTE and 5G use the MTN or Vodacom cellular networks and need no cabling. Fixed wireless is a dedicated radio link from our tower to your roof, ideal where fibre has not arrived.', k:'difference fibre lte 5g wireless which best compare choose'},
+ {cat:'Hardware & installs', q:'Do you install outdoor antennas and masts?', a:'Yes. Our own technicians install LTE antennas, wireless radios, masts and mesh Wi-Fi across Cape Town. Antenna installs start at R950 and mast installs at R1 499.', k:'antenna mast radio install outdoor roof dish installation price'},
+ {cat:'Hardware & installs', q:'What happens during load-shedding?', a:'Your fibre box and router need power. Our Micro UPS (R299) keeps your router and fibre box online for several hours. LTE and 5G towers have their own batteries but can drop during longer stages.', k:'load shedding loadshedding power outage eskom ups battery backup'},
+ {cat:'Hardware & installs', q:'Is there a warranty on hardware?', a:'All hardware carries the manufacturer\'s warranty, usually 12 to 24 months. We handle the swap for you, so you never deal with the supplier directly.', k:'warranty broken faulty return replace guarantee'},
+ {cat:'Hardware & installs', q:'How much is delivery?', a:'Delivery anywhere in Cape Town is R99, and free on orders over R1 500. Most orders arrive in 1 to 3 working days.', k:'delivery shipping courier cost free arrive'},
+ {cat:'Support', q:'My internet is slow. What should I do?', a:'First restart your router and fibre box by switching them off for 30 seconds. Test speed with a cable if you can. If it is still slow, WhatsApp us your account number and we will check the line remotely.', k:'slow speed down not working offline problem fault help restart'},
+ {cat:'Support', q:'What are your support hours?', a:'Our Cape Town support team is available '+B.hours+'. Network faults are monitored around the clock.', k:'support hours open time contact help weekend'},
+ {cat:'Business', q:'Do you offer business connectivity?', a:'Yes. We offer business fibre with service level agreements, static IPs, backup LTE failover and office Wi-Fi installs. Ask us for a quote.', k:'business office company sla static ip enterprise quote'}
+];
+
+/* ---------- state ---------- */
+const S = {
+  cart: store.get('venntel.cart', []),
+  planTab: 'fibre',
+  shopCat: 'all', shopSort: 'pop', shopQ: '',
+  covQuery: '', faqCat: 'all', faqQ: '',
+  lastOrder: null
+};
+
+/* ---------- artwork ---------- */
+function prodArt(type){
+  const bg = `<rect width="400" height="300" fill="var(--panel)"/><circle cx="330" cy="60" r="90" fill="var(--sky2)" opacity=".7"/><ellipse cx="200" cy="250" rx="120" ry="14" fill="var(--ink)" opacity=".1"/>`;
+  const leds = (x, y, n) => Array.from({length:n}, (_, i) => `<circle cx="${x+i*16}" cy="${y}" r="3.5" fill="${i%3==2?'var(--sun)':'#36d399'}"/>`).join('');
+  const A = {
+    router:`<g><rect x="150" y="70" width="12" height="110" rx="6" fill="var(--m3)" transform="rotate(-12 156 180)"/><rect x="238" y="70" width="12" height="110" rx="6" fill="var(--m3)" transform="rotate(12 244 180)"/><rect x="186" y="58" width="12" height="122" rx="6" fill="var(--m3)"/><rect x="204" y="64" width="12" height="116" rx="6" fill="var(--m3)" transform="rotate(4 210 180)"/><path d="M100 196 L300 196 L320 236 L80 236 Z" fill="var(--m3)"/><path d="M100 196 L300 196 L304 204 L96 204 Z" fill="var(--m2)"/>${leds(140,220,8)}</g>`,
+    mesh:`<g><rect x="70" y="110" width="80" height="130" rx="22" fill="#fff" stroke="var(--line)"/><rect x="160" y="80" width="80" height="160" rx="22" fill="#fff" stroke="var(--line)"/><rect x="250" y="110" width="80" height="130" rx="22" fill="#fff" stroke="var(--line)"/><circle cx="110" cy="140" r="4" fill="#36d399"/><circle cx="200" cy="110" r="4" fill="#36d399"/><circle cx="290" cy="140" r="4" fill="#36d399"/><path d="M160 100 q40 -30 80 0" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`,
+    mesh1:`<g><rect x="160" y="70" width="80" height="170" rx="24" fill="#fff" stroke="var(--line)"/><circle cx="200" cy="100" r="4" fill="#36d399"/><path d="M168 96 q32 -26 64 0" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`,
+    mesh2:`<g><rect x="110" y="90" width="80" height="150" rx="22" fill="#fff" stroke="var(--line)"/><rect x="210" y="90" width="80" height="150" rx="22" fill="#fff" stroke="var(--line)"/><circle cx="150" cy="118" r="4" fill="#36d399"/><circle cx="250" cy="118" r="4" fill="#36d399"/><path d="M160 76 q40 -26 80 0" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`,
+    switch:`<g><path d="M80 150 L320 150 L336 190 L64 190Z" fill="var(--m2)"/><rect x="64" y="190" width="272" height="46" rx="4" fill="var(--m3)"/>${[0,1,2,3,4].map(i=>`<rect x="${96+i*36}" y="200" width="26" height="22" rx="2" fill="var(--sun)"/>`).join('')}<circle cx="300" cy="211" r="6" fill="var(--m2)"/>${leds(100,170,5)}</g>`,
+    lte:`<g><rect x="150" y="50" width="100" height="190" rx="16" fill="#fff" stroke="var(--line)" stroke-width="2"/><rect x="150" y="200" width="100" height="40" rx="0" fill="var(--panel2)"/><path d="M180 90 v30 M195 80 v40 M210 70 v50 M225 60 v60" stroke="var(--indigo)" stroke-width="6" stroke-linecap="round"/>${leds(170,150,4)}<text x="200" y="226" text-anchor="middle" font-size="16" font-weight="800" fill="var(--indigo)">LTE</text></g>`,
+    g5:`<g><ellipse cx="200" cy="232" rx="66" ry="14" fill="var(--m2)"/><rect x="134" y="70" width="132" height="162" fill="var(--m3)"/><ellipse cx="200" cy="70" rx="66" ry="14" fill="var(--m2)"/><rect x="160" y="70" width="14" height="162" fill="#fff" opacity=".08"/><text x="200" y="160" text-anchor="middle" font-size="38" font-weight="800" fill="var(--sun)">5G</text>${leds(176,196,4)}</g>`,
+    antenna:`<g><rect x="196" y="140" width="10" height="110" fill="var(--m2)"/><rect x="130" y="40" width="140" height="120" rx="14" fill="#fff" stroke="var(--line)" stroke-width="2"/><rect x="146" y="56" width="108" height="88" rx="8" fill="var(--panel2)"/><path d="M170 100h60M200 70v60" stroke="var(--indigo)" stroke-width="4" opacity=".5"/><path d="M290 70a40 40 0 0 1 0 60M306 56a60 60 0 0 1 0 88" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`,
+    dish:`<g><rect x="196" y="150" width="10" height="100" fill="var(--m2)"/><ellipse cx="190" cy="120" rx="44" ry="74" fill="#fff" stroke="var(--line)" stroke-width="2" transform="rotate(-10 190 120)"/><ellipse cx="196" cy="120" rx="28" ry="52" fill="var(--panel2)" transform="rotate(-10 196 120)"/><rect x="220" y="110" width="40" height="16" rx="6" fill="var(--m3)"/><path d="M280 90a40 40 0 0 1 0 60M298 74a62 62 0 0 1 0 92" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/></g>`,
+    ups:`<g><rect x="120" y="90" width="160" height="140" rx="18" fill="var(--m3)"/><rect x="120" y="90" width="160" height="30" rx="14" fill="var(--m2)"/><path d="M206 136 182 176h22l-6 32 26-44h-22z" fill="var(--sun)"/><rect x="250" y="190" width="18" height="10" rx="3" fill="#36d399"/></g>`,
+    tool:`<g><path d="M90 230 V150 L170 90 L250 150 V230 Z" fill="#fff" stroke="var(--line)" stroke-width="2"/><rect x="150" y="180" width="40" height="50" fill="var(--panel2)"/><rect x="235" y="70" width="8" height="160" fill="var(--m2)"/><circle cx="239" cy="66" r="10" fill="var(--coral)"/><path d="M215 50a30 30 0 0 1 48 0M205 36a46 46 0 0 1 68 0" stroke="var(--coral)" stroke-width="4" fill="none" stroke-linecap="round"/><g transform="translate(270 150) rotate(40)"><rect x="-8" y="0" width="16" height="80" rx="6" fill="var(--sun)"/><circle cx="0" cy="0" r="20" fill="var(--sun)"/><rect x="-7" y="-24" width="14" height="22" fill="var(--panel)"/></g></g>`
+  };
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${bg}${A[type]||A.router}</svg>`;
+}
+
+function heroScene(){
+  let s = 7, rnd = () => (s = s*16807 % 2147483647) / 2147483647;
+  let city = '', win = '';
+  for(let x = 250; x < 1380;){
+    const w = 14 + rnd()*30, h = 12 + rnd()*(x>600&&x<1000?70:40);
+    city += `<rect x="${x.toFixed(0)}" y="${(872-h).toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}"/>`;
+    for(let wy = 872-h+6; wy < 864; wy += 9) for(let wx = x+4; wx < x+w-4; wx += 8) if(rnd() > .62) win += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="3" height="4"/>`;
+    x += w + 2;
+  }
+  let stars = '';
+  for(let i = 0; i < 60; i++) stars += `<circle cx="${(rnd()*1600).toFixed(0)}" cy="${(rnd()*520).toFixed(0)}" r="${(rnd()*1.6+.6).toFixed(1)}" class="${i%4?'':'twinkle'}"/>`;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  return `<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset=".55" style="stop-color:var(--sky2)"/><stop offset="1" style="stop-color:var(--sky3)"/></linearGradient>
+    <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--m2)"/><stop offset="1" style="stop-color:var(--sea)"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <g fill="#fff" class="stars" opacity="var(--starop,0)" style="opacity:var(--starop)">${stars}</g>
+  <g class="land"><circle cx="1330" cy="700" r="130" fill="var(--sun)" opacity=".85"/>
+  <circle cx="1330" cy="700" r="190" fill="var(--sun)" opacity=".18"/>
+  <path d="M0 780 L120 730 L210 748 L300 712 L380 730 L470 700 L560 724 L700 706 L820 720 L960 700 L1100 716 L1240 690 L1380 720 L1500 704 L1600 720 V1000 H0Z" fill="var(--m1)"/>
+  <path d="M0 820 L80 790 L150 700 Q185 640 222 700 L300 760 L380 742 L440 690 L500 662 L1050 658 L1110 668 L1170 606 L1230 670 L1320 740 L1420 776 L1600 800 V1000 H0Z" fill="var(--m2)"/>
+  <path d="M500 662 Q540 640 590 650 Q640 628 710 646 Q780 626 850 646 Q920 628 990 646 Q1030 640 1050 658 L1044 672 Q1020 690 1000 668 Q960 700 930 672 Q880 696 850 672 Q800 702 760 672 Q720 690 690 670 Q640 700 610 672 Q570 694 540 672 Q512 684 500 662Z" fill="var(--cloud)" opacity=".92"/>
+  <path d="M0 880 Q260 836 520 852 Q800 830 1080 850 Q1340 836 1600 860 V1000 H0Z" fill="var(--m3)"/>
+  <g fill="var(--m3)">${city}</g>
+  <g fill="var(--sun)" opacity=".9">${win}</g>
+  <rect y="884" width="1600" height="116" fill="url(#seaG)"/>
+  <g stroke="var(--sky3)" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="M1240 905h180M1270 925h120M1290 945h80M300 915h90M620 940h60M900 912h110"/></g>
+  <path id="fibreLine" d="M250 876 C560 866 900 882 1458 870" stroke="var(--coral)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle r="7" fill="#fff" stroke="var(--coral)" stroke-width="3">${reduce?'':'<animateMotion dur="5s" repeatCount="indefinite"><mpath href="#fibreLine"/></animateMotion>'}</circle>
+  <g stroke="var(--m3)" stroke-width="7" stroke-linecap="round" fill="none"><path d="M1440 880 L1470 650 L1500 880M1448 820h44M1455 760h30M1462 705h16M1448 820 L1485 760 M1492 820 L1455 760"/></g>
+  <circle cx="1470" cy="645" r="9" fill="var(--coral)"/>
+  <g fill="none" stroke="var(--coral)" stroke-width="5"><circle class="ring" cx="1470" cy="640" r="60"/><circle class="ring" cx="1470" cy="640" r="60"/><circle class="ring" cx="1470" cy="640" r="60"/></g></g>
+  </svg>`;
+}
+
+function techArt(t){
+  const sky = `<rect width="400" height="300" fill="var(--panel)"/><circle cx="320" cy="70" r="46" fill="var(--sun)" opacity=".8"/><path d="M0 230 Q100 200 200 214 Q300 196 400 220 V300 H0Z" fill="var(--m1)" opacity=".6"/>`;
+  const house = (x) => `<g transform="translate(${x} 0)"><path d="M0 250 V180 L60 140 L120 180 V250Z" fill="#fff" stroke="var(--line)" stroke-width="2"/><path d="M-10 186 L60 136 L130 186" stroke="var(--m3)" stroke-width="10" fill="none" stroke-linejoin="round"/><rect x="46" y="200" width="28" height="50" fill="var(--panel2)"/><rect x="16" y="196" width="22" height="20" fill="var(--sun)" opacity=".8"/></g>`;
+  const X = {
+    fibre:`${sky}${house(60)}<path d="M400 262 H230 Q200 262 200 240 V230" stroke="var(--coral)" stroke-width="6" fill="none"/><path d="M400 274 H190" stroke="var(--indigo)" stroke-width="6" opacity=".5"/><circle cx="300" cy="262" r="8" fill="#fff" stroke="var(--coral)" stroke-width="3"/><rect y="270" width="400" height="30" fill="var(--m3)" opacity=".2"/>`,
+    lte:`${sky}${house(40)}<g stroke="var(--m3)" stroke-width="6" stroke-linecap="round"><path d="M300 260 L320 110 L340 260M306 210h28M312 160h16"/></g><circle cx="320" cy="104" r="8" fill="var(--coral)"/><path d="M280 120a50 50 0 0 0 -40 40M268 100a76 76 0 0 0 -56 60" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+    g5:`${sky}${house(40)}<g stroke="var(--m3)" stroke-width="6" stroke-linecap="round"><path d="M300 260 L320 90 L340 260M306 210h28M312 150h16"/></g><circle cx="320" cy="86" r="8" fill="var(--coral)"/><path d="M285 100a50 50 0 0 0 -40 40M272 80a76 76 0 0 0 -56 60M259 60a100 100 0 0 0 -72 80" stroke="var(--coral)" stroke-width="5" fill="none" stroke-linecap="round"/><text x="356" y="140" font-size="30" font-weight="800" fill="var(--indigo)">5G</text>`,
+    wireless:`${sky}${house(30)}<rect x="96" y="96" width="6" height="50" fill="var(--m3)"/><ellipse cx="108" cy="96" rx="10" ry="18" fill="#fff" stroke="var(--m3)" stroke-width="3"/><g stroke="var(--m3)" stroke-width="6" stroke-linecap="round"><path d="M310 260 L330 70 L350 260M316 200h28M322 130h16"/></g><ellipse cx="318" cy="80" rx="10" ry="18" fill="#fff" stroke="var(--m3)" stroke-width="3"/><path d="M122 96 Q210 60 304 80" stroke="var(--coral)" stroke-width="4" stroke-dasharray="10 8" fill="none"/>`,
+    install:`${sky}${prodArt('tool').replace(/^<svg[^>]*>|<\/svg>$/g,'')}`,
+    power:`${sky}${prodArt('ups').replace(/^<svg[^>]*>|<\/svg>$/g,'')}`,
+    story:`${sky}<path d="M0 230 L60 200 L90 140 Q110 110 130 140 L170 190 L210 170 L240 150 L380 148 L400 160 V300 H0Z" fill="var(--m2)"/><path d="M240 150 Q270 138 300 144 Q340 134 380 148 L376 156 Q340 166 310 156 Q270 166 244 156Z" fill="var(--cloud)"/><rect y="240" width="400" height="60" fill="var(--m3)"/>${Array.from({length:14},(_,i)=>`<rect x="${20+i*27}" y="${226-(i*37%30)}" width="20" height="${14+(i*37%30)}" fill="var(--m3)"/>`).join('')}`
+  };
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${X[t]}</svg>`;
+}
+
+/* ---------- shared fragments ---------- */
+function planCard(p){
+  const t = p.tech;
+  const feats = t==='fibre' ? [`${p.speed} Mbps down, ${p.up} Mbps up`,'Uncapped and unshaped','Free installation and router'] :
+    t==='wireless' ? [`${p.speed}/${p.up} Mbps dedicated link`,'Uncapped and unshaped',`Once-off install ${money(p.setup)}`] :
+    [`Up to ${p.speed} Mbps`, p.data, 'MTN or Vodacom network'];
+  return `<article class="plan ${p.hot?'hot':''}">${p.hot?`<span class="tag">${p.hot}</span>`:''}
+    <div><div class="note" style="font-weight:700;color:var(--coral)">${esc(p.name)}</div><div class="speed">${p.speed>=1000?'1':p.speed}<small>${p.speed>=1000?'Gbps':'Mbps'}</small></div></div>
+    <div class="price">${money(p.price)} <small>per month</small></div>
+    <ul>${feats.map(f=>`<li>${ic('check',18)}<span>${esc(f)}</span></li>`).join('')}</ul>
+    <button class="btn ${p.hot?'primary':'ghost'} block" data-add-plan="${p.id}">Choose ${esc(p.name)}</button>
+  </article>`;
+}
+function prodCard(p){
+  return `<article class="prod"><button class="pic" data-view="${p.id}" aria-label="View ${esc(p.name)}">${prodArt(p.art)}${p.badge?`<span class="pbadge">${p.badge}</span>`:''}</button>
+  <div class="body"><span class="cat">${CATS[p.cat]}</span><h3>${esc(p.name)}</h3>
+  <div class="row"><span class="price">${money(p.price)}${p.was?`<span class="was">${money(p.was)}</span>`:''}</span><button class="btn primary sm" data-add="${p.id}" aria-label="Add ${esc(p.name)} to cart">${ic('plus',18)} Add</button></div></div></article>`;
+}
+function planTabs(){
+  return `<div class="tabs" role="tablist">${Object.entries(TECH).map(([k,v])=>`<button role="tab" class="${S.planTab===k?'on':''}" data-tab="${k}">${v.label}</button>`).join('')}</div>`;
+}
+function ctaBand(){
+  return `<section class="band"><div class="wrap"><div class="cta"><div><h2>Not sure which line suits you?</h2><p>Tell us your suburb and how your household uses the internet. We will recommend the best plan, and you can chat to a real person in Cape Town.</p></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn dark" href="#coverage">Check coverage</a><a class="btn" style="background:#fff;color:#1f1e1b" href="#contact">Talk to us</a></div></div></div></section>`;
+}
+function searchBox(id, val=''){
+  return `<form class="search" data-search="${id}" autocomplete="off"><span class="pin">${ic('pin')}</span><input id="${id}" value="${esc(val)}" placeholder="Enter your suburb, e.g. Observatory" aria-label="Suburb"><button class="btn primary"><span>Check<span class="hide-sm"> coverage</span></span></button><div class="sugg" hidden></div></form>`;
+}
+
+/* ---------- pages ---------- */
+const PAGES = {};
+
+PAGES.home = () => `
+<section class="hero">${heroScene()}
+  <div class="inner">
+    <h1>Reliable, honest internet for Cape Town</h1>
+    <p class="lede">Fibre, LTE, 5G and fixed wireless on the MTN and Vodacom networks, installed by our own local technicians.</p>
+    <div class="herocta"><a class="btn primary" href="#coverage">${ic('pin',18)} Check coverage</a><a class="btn ghost" href="#shop">Shop hardware ${ic('arrow',18)}</a></div>
+    <ul class="heroticks">${['Month-to-month, no contracts','Uncapped fibre from '+money(399)+' pm','Local installs and support'].map(t=>`<li>${ic('check',16)}<span>${t}</span></li>`).join('')}</ul>
+  </div>
+</section>
+<section class="band"><div class="wrap">
+  <div class="sechead"><h2>Four ways to get connected</h2><p>Whatever is in the ground or in the air on your street, there is a ${esc(B.name)} plan for it.</p></div>
+  <div class="techs">${Object.entries(TECH).map(([k,v])=>`<a class="tech" href="#services" data-goto-svc="${k}"><span class="ic">${ic(v.icon,26)}</span><h3>${v.label}</h3><p>${v.blurb}</p><span class="from">from <b>${money(Math.min(...PLANS[k].map(p=>p.price)))}</b> pm</span></a>`).join('')}</div>
+</div></section>
+<section class="band" style="background:var(--panel2)"><div class="wrap">
+  <div class="sechead"><div><h2>Plans that make sense</h2><p class="lede" style="margin-top:10px">Month-to-month, no contracts and no hidden fees. Prices include VAT.</p></div>${planTabs()}</div>
+  <div class="plans" id="homePlans">${PLANS[S.planTab].map(p=>planCard({...p,tech:S.planTab})).join('')}</div>
+</div></section>
+<section class="band deepband"><div class="wrap split">
+  <div><h2>Stay online through load-shedding</h2><p class="lede" style="margin-top:14px">A Micro UPS keeps your fibre box and Wi-Fi running when the power goes, now on sale for ${money(299)}. We size it, set it up and test it on install day.</p>
+  <ul class="ticks" style="margin:24px 0">${['Backup power for router and fibre box','Automatic switchover, no restart needed','Fitted by our technicians on the same visit'].map(t=>`<li>${ic('check',18)}<span>${t}</span></li>`).join('')}</ul>
+  <button class="btn primary" data-add="micro-ups">${ic('bolt',18)} Add Micro UPS, ${money(299)}</button></div>
+  <div class="art" style="background:rgba(255,255,255,.06)">${prodArt('ups')}</div>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="sechead"><h2>Connected in three easy steps</h2></div>
+  <div class="steps">
+    <div class="step"><span class="ic">${ic('search')}</span><h3>Check your area</h3><p>Type your suburb and see every plan available on your street.</p></div>
+    <div class="step"><span class="ic">${ic('cart')}</span><h3>Pick a plan and order</h3><p>Choose a plan and any hardware, and pay securely online.</p></div>
+    <div class="step"><span class="ic">${ic('tool')}</span><h3>We install, you stream</h3><p>Our technician sets everything up and tests it before leaving.</p></div>
+  </div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="sechead"><h2>Popular in the shop</h2><a class="btn ghost" href="#shop">See all products ${ic('arrow',18)}</a></div>
+  <div class="products">${['cudy-wr3000','cudy-m1300-2','cudy-ac1200','micro-ups'].map(id=>prodCard(prodById(id))).join('')}</div>
+</div></section>
+${ctaBand()}`;
+
+PAGES.about = () => `
+<section class="band phero"><div class="wrap split">
+  <div><h1>Reliable, honest internet from an owner-managed ISP</h1><p class="lede">${esc(B.name)} is small on purpose, so the people who run the business are the people who look after you.</p></div>
+  <div class="art">${techArt('story')}</div>
+</div></section>
+<section class="band"><div class="wrap split" style="align-items:start">
+  <div><h2>Our story</h2>
+  <p class="lede" style="margin-top:18px">Venn is an owner managed ISP focused on delivering reliable and honest internet.</p>
+  <span class="samp" style="margin-top:16px">Full story to be supplied by Venntel</span></div>
+  <blockquote style="margin:0;padding:clamp(24px,3vw,40px);border-radius:28px;background:var(--panel);font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.3;letter-spacing:-.01em">“We're not a big corporate and we value our clients based on the belief that Internet is integral to their daily lives.”</blockquote>
+</div></section>
+<section class="band" style="background:var(--panel2)"><div class="wrap">
+  <div class="sechead"><h2>What we stand for</h2></div>
+  <div class="values">${[
+    ['heart','Honest advice','We recommend the plan your home needs, even when it is the cheaper one.'],
+    ['tool','Our own installers','Trained, uniformed technicians who treat your home with care.'],
+    ['clock','Fast turnaround','LTE and 5G live same day; fibre usually within ten working days.'],
+    ['chat','Real local support','WhatsApp, email or phone a team based right here in Cape Town.']
+  ].map(([i,t,d])=>`<div class="step" style="background:var(--bg)"><span class="ic">${ic(i)}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
+</div></section>
+${ctaBand()}`;
+
+PAGES.services = () => `
+<section class="band phero"><div class="wrap"><h1>Connectivity and installations, done properly</h1><p class="lede">Four connection types, the hardware to go with them and technicians who install it all. Prices include VAT.</p>
+<div class="chips" style="margin-top:20px">${Object.entries(TECH).map(([k,v])=>`<button class="chip" data-jump="svc-${k}">${v.label}</button>`).join('')}<button class="chip" data-jump="svc-install">Installations</button><button class="chip" data-jump="svc-biz">Business</button></div></div></section>
+<section class="band" style="padding-block:0"><div class="wrap">
+${Object.entries(TECH).map(([k,v])=>`<div class="svc" id="svc-${k}"><div class="art">${techArt(k)}</div>
+  <div><span class="ic" style="color:var(--coral)">${ic(v.icon,30)}</span><h2 style="margin-top:8px">${v.label}</h2><p class="lede" style="margin-top:12px">${v.blurb}</p>
+  <ul class="ticks" style="margin:20px 0">${v.perks.map(p=>`<li>${ic('check',18)}<span>${p}</span></li>`).join('')}</ul>
+  <div class="pricelist">${PLANS[k].map(p=>`<div><span>${esc(p.name)} <span class="note">${p.speed} Mbps</span></span><b>${money(p.price)} pm</b></div>`).join('')}</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button class="btn primary" data-plans-tab="${k}">See ${v.label} plans</button><a class="btn ghost" href="#coverage">Check coverage</a></div></div></div>`).join('')}
+<div class="svc" id="svc-install"><div class="art">${techArt('install')}</div>
+  <div><span class="ic" style="color:var(--coral)">${ic('tool',30)}</span><h2 style="margin-top:8px">Installations</h2><p class="lede" style="margin-top:12px">Routers, antennas, radios, masts and mesh Wi-Fi, fitted by our own team anywhere in Cape Town.</p>
+  <div class="pricelist">${PRODUCTS.filter(p=>p.cat==='install').map(p=>`<div><span>${esc(p.name)}</span><b>${money(p.price)}</b></div>`).join('')}<div><span>Call-out fee beyond 40 km from the CBD</span><b>${money(350)}</b></div></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><a class="btn primary" href="#shop" data-shopcat="install">Book an installation</a></div></div></div>
+<div class="svc" id="svc-biz"><div class="art">${techArt('fibre')}</div>
+  <div><span class="ic" style="color:var(--coral)">${ic('building',30)}</span><h2 style="margin-top:8px">Business connectivity</h2><p class="lede" style="margin-top:12px">Dedicated fibre with an SLA, LTE failover that switches over automatically, static IPs and office Wi-Fi designed for your floor plan.</p>
+  <ul class="ticks" style="margin:20px 0">${['Business fibre from R1 499 pm','Automatic LTE backup line','Static IP and priority support','Site survey and Wi-Fi design'].map(p=>`<li>${ic('check',18)}<span>${p}</span></li>`).join('')}</ul>
+  <a class="btn primary" href="#contact">Request a business quote</a></div></div>
+</div></section>
+${ctaBand()}`;
+
+PAGES.shop = () => {
+  let list = PRODUCTS.filter(p => (S.shopCat==='all' || p.cat===S.shopCat) && (!S.shopQ || norm(p.name+' '+p.blurb).includes(norm(S.shopQ))));
+  if(S.shopSort==='lo') list = [...list].sort((a,b)=>a.price-b.price);
+  if(S.shopSort==='hi') list = [...list].sort((a,b)=>b.price-a.price);
+  return `<section class="band phero"><div class="wrap"><h1>Hardware and installs</h1><p class="lede">Routers, mesh Wi-Fi, networking gear, backup power and professional installation. Delivery across Cape Town, free over ${money(CONFIG.delivery.freeOver)}.</p></div></section>
+  <section class="band"><div class="wrap">
+  <div class="shopbar"><div class="tabs">${[['all','All'],...Object.entries(CATS)].map(([k,v])=>`<button class="${S.shopCat===k?'on':''}" data-cat="${k}">${v}</button>`).join('')}</div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><input class="input" id="shopQ" placeholder="Search products" value="${esc(S.shopQ)}" style="width:220px"><select class="input" id="shopSort" style="width:auto"><option value="pop">Popular</option><option value="lo" ${S.shopSort==='lo'?'selected':''}>Price, low to high</option><option value="hi" ${S.shopSort==='hi'?'selected':''}>Price, high to low</option></select></div></div>
+  <div class="products" id="prodGrid">${list.length ? list.map(prodCard).join('') : `<div class="empty"><h3>No products match that search</h3><button class="btn ghost" data-cat="all">Clear filters</button></div>`}</div>
+  </div></section>`;
+};
+
+PAGES.coverage = () => `
+<section class="band phero"><div class="wrap"><h1>Check coverage in your area</h1><p class="lede">Type your suburb to see which connections reach your street and what each plan costs.</p>
+${searchBox('covQ', S.covQuery)}
+<p class="note" style="margin-top:12px">Demo coverage data for ${AREAS.length} Cape Town suburbs. The live site will check exact street addresses with the network partners.</p></div></section>
+<section class="band"><div class="wrap cov" id="covOut">${coverageResult()}</div></section>`;
+
+function coverageResult(){
+  if(!S.covQuery) return allAreasTable();
+  const a = findArea(S.covQuery);
+  if(!a){
+    const near = closest(S.covQuery);
+    return `<div class="result"><h2>We could not find “${esc(S.covQuery)}” yet</h2><p class="lede" style="margin-top:10px">Did you mean one of these? If your area is not listed, leave your details and we will check it by hand.</p>
+    <div class="chips">${near.map(n=>`<button class="chip" data-cov="${esc(n.name)}">${esc(n.name)}</button>`).join('')}</div>
+    <a class="btn primary" style="margin-top:20px" href="#contact">Ask us to check my address</a></div>${allAreasTable()}`;
+  }
+  const av = techAvail(a), plans = plansFor(a);
+  const tile = (k, yes, detail) => `<div class="av ${yes?'yes':'no'}"><span class="ic" style="color:${yes?'var(--ok)':'var(--muted)'}">${ic(TECH[k].icon)}</span><b>${TECH[k].label}</b><span class="st">${yes?ic('check',16)+' Available':'Not yet'}</span><small>${detail}</small></div>`;
+  const bars = `<span class="bars">${[1,2,3,4].map(i=>`<i class="${i<=a.lte?'f':''}" style="height:${i*4}px"></i>`).join('')}</span>`;
+  const groups = ['fibre','g5','lte','wireless'].filter(k => av[k]);
+  return `<div class="result">
+    <div class="sechead" style="margin:0"><div><span class="note">${esc(a.region)}</span><h2>Great news, ${esc(a.name)} is covered</h2></div><span class="samp">${groups.length} of 4 technologies available</span></div>
+    <div class="avail">
+      ${tile('fibre', av.fibre, av.fibre ? a.fibre.join(', ') : 'Register interest and we will alert you')}
+      ${tile('g5', av.g5, av.g5 ? 'MTN and Vodacom 5G' : 'LTE is available instead')}
+      ${tile('lte', true, `Signal ${bars} ${['','Weak','Fair','Good','Strong'][a.lte]}`)}
+      ${tile('wireless', av.wireless, av.wireless ? 'Line of sight to our tower' : 'Outside our tower range')}
+    </div>
+  </div>
+  ${groups.map(k=>`<div><h3 style="margin:16px 0 0;font-size:24px">${TECH[k].label} in ${esc(a.name)}</h3><div class="plans">${plans.filter(p=>p.tech===k).map(planCard).join('')}</div></div>`).join('')}
+  <div class="card"><b>Not seeing your area or need a business line?</b> <a href="#contact" class="linkbtn">Ask us to check your exact address</a></div>`;
+}
+function allAreasTable(){
+  return `<div><div class="sechead"><h2>Areas we cover</h2><p>Tap a suburb to see its plans.</p></div><div class="scroll"><table>
+  <thead><tr><th>Suburb</th><th class="c">Fibre</th><th class="c">5G</th><th class="c">LTE</th><th class="c">Wireless</th></tr></thead>
+  <tbody>${AREAS.map(a=>`<tr><td><button class="linkbtn" data-cov="${esc(a.name)}">${esc(a.name)}</button><br><span class="note">${esc(a.region)}</span></td>${[a.fibre.length,a.g5,1,a.wireless].map(v=>`<td class="c"><span class="dot ${v?'':'n'}" aria-label="${v?'Yes':'No'}"></span></td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+}
+
+PAGES.faq = () => {
+  const cats = [...new Set(FAQ.map(f=>f.cat))];
+  return `<section class="band phero"><div class="wrap"><h1>Questions, answered</h1><p class="lede">Everything about plans, installs, billing and load-shedding. Still stuck? Our chat assistant and team are a tap away.</p>
+  <div class="search" style="margin-top:24px"><span class="pin">${ic('search')}</span><input id="faqQ" placeholder="Search the FAQ" value="${esc(S.faqQ)}" aria-label="Search FAQ"></div></div></section>
+  <section class="band"><div class="wrap faqgrid"><div class="faqnav">${['all',...cats].map(c=>`<button class="${S.faqCat===c?'on':''}" data-faqcat="${c}">${c==='all'?'All questions':c}</button>`).join('')}</div><div id="faqList">${faqList()}</div></div></section>${ctaBand()}`;
+};
+function faqList(){
+  const q = norm(S.faqQ);
+  const l = FAQ.filter(f => (S.faqCat==='all'||f.cat===S.faqCat) && (!q || norm(f.q+' '+f.a+' '+f.k).includes(q)));
+  return l.length ? l.map((f,i)=>`<details class="q" ${i===0&&!q?'open':''}><summary>${esc(f.q)}</summary><p class="a">${esc(f.a)}</p></details>`).join('') : `<div class="empty"><h3>No answers for that yet</h3><p class="note">Try the chat assistant or send us a message.</p><button class="btn primary" data-openchat>Ask the assistant</button></div>`;
+}
+
+PAGES.contact = () => `
+<section class="band phero"><div class="wrap"><h1>Talk to a real person in Cape Town</h1><p class="lede">Sales, support or a quote for your business. We reply within one working day, usually much sooner.</p></div></section>
+<section class="band"><div class="wrap contact">
+  <form id="contactForm" novalidate>
+    <div class="formgrid">
+      <div class="field"><label for="cName">Full name</label><input class="input" id="cName" autocomplete="name"><span class="err"></span></div>
+      <div class="field"><label for="cPhone">Phone</label><input class="input" id="cPhone" type="tel" placeholder="e.g. 082 555 0123" autocomplete="tel"><span class="err"></span></div>
+      <div class="field"><label for="cEmail">Email</label><input class="input" id="cEmail" type="email" autocomplete="email"><span class="err"></span></div>
+      <div class="field"><label for="cSuburb">Suburb</label><input class="input" id="cSuburb" list="suburbList"><datalist id="suburbList">${AREAS.map(a=>`<option value="${esc(a.name)}">`).join('')}</datalist><span class="err"></span></div>
+      <div class="field full"><label for="cTopic">How can we help?</label><select class="input" id="cTopic"><option>New connection</option><option>Installation booking</option><option>Technical support</option><option>Billing</option><option>Business quote</option></select></div>
+      <div class="field full"><label for="cMsg">Message</label><textarea class="input" id="cMsg" placeholder="Tell us a bit about your home or office"></textarea><span class="err"></span></div>
+      <div class="full"><button class="btn primary">${ic('send',18)} Send enquiry</button></div>
+    </div>
+    <div id="contactOk" hidden></div>
+  </form>
+  <aside class="card">
+    <h3 style="margin-bottom:8px">Reach us directly</h3>
+    <div class="cline"><span class="ic">${ic('whatsapp')}</span><div><small>WhatsApp</small><b>${B.whatsapp}</b></div></div>
+    <div class="cline"><span class="ic">${ic('phone')}</span><div><small>Call</small><a href="tel:${B.phone.replace(/\s/g,'')}"><b>${B.phone}</b></a></div></div>
+    <div class="cline"><span class="ic">${ic('mail')}</span><div><small>Email</small><a href="mailto:${B.email}"><b>${B.email}</b></a></div></div>
+    <div class="cline"><span class="ic">${ic('pin')}</span><div><small>Office</small><b>${B.address}</b></div></div>
+    <div class="cline"><span class="ic">${ic('clock')}</span><div><small>Hours</small><b>${B.hours}</b></div></div>
+  </aside>
+</div></section>`;
+
+PAGES.checkout = () => {
+  if(S.lastOrder) return orderDone(S.lastOrder);
+  if(!S.cart.length) return `<section class="band"><div class="wrap empty"><span style="color:var(--coral)">${ic('cart',48)}</span><h2>Your cart is empty</h2><p class="lede">Choose a plan or add some hardware to get started.</p><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn primary" href="#coverage">Find a plan</a><a class="btn ghost" href="#shop">Visit the shop</a></div></div></section>`;
+  const hasPlan = S.cart.some(i => i.kind==='plan');
+  const today = new Date(); today.setDate(today.getDate()+3);
+  const minDate = today.toISOString().slice(0,10);
+  return `<section class="band"><div class="wrap"><h1 style="font-size:clamp(32px,4vw,48px);margin-bottom:28px">Checkout</h1>
+  <div class="checkout"><form id="coForm" novalidate>
+    <fieldset class="fs"><legend>Your details</legend><div class="formgrid">
+      <div class="field"><label for="oFirst">First name</label><input class="input" id="oFirst" autocomplete="given-name"><span class="err"></span></div>
+      <div class="field"><label for="oLast">Last name</label><input class="input" id="oLast" autocomplete="family-name"><span class="err"></span></div>
+      <div class="field"><label for="oEmail">Email</label><input class="input" id="oEmail" type="email" autocomplete="email"><span class="err"></span></div>
+      <div class="field"><label for="oPhone">Mobile number</label><input class="input" id="oPhone" type="tel" placeholder="082 555 0123" autocomplete="tel"><span class="err"></span></div>
+      ${hasPlan?`<div class="field full"><label for="oId">SA ID or passport number (RICA)</label><input class="input" id="oId" inputmode="numeric"><span class="err"></span></div>`:''}
+    </div></fieldset>
+    <fieldset class="fs"><legend>${hasPlan?'Installation address':'Delivery address'}</legend><div class="formgrid">
+      <div class="field full"><label for="oStreet">Street address</label><input class="input" id="oStreet" autocomplete="street-address"><span class="err"></span></div>
+      <div class="field"><label for="oSuburb">Suburb</label><input class="input" id="oSuburb" list="suburbList2" value="${esc(findArea(S.covQuery)?.name||'')}"><datalist id="suburbList2">${AREAS.map(a=>`<option value="${esc(a.name)}">`).join('')}</datalist><span class="err"></span></div>
+      <div class="field"><label for="oCode">Postal code</label><input class="input" id="oCode" inputmode="numeric" maxlength="4"><span class="err"></span></div>
+      ${hasPlan?`<div class="field"><label for="oDate">Preferred install date</label><input class="input" id="oDate" type="date" min="${minDate}" value="${minDate}"></div><div class="field"><label for="oSlot">Time slot</label><select class="input" id="oSlot"><option>Morning, 8:00 to 12:00</option><option>Afternoon, 12:00 to 17:00</option></select></div>`:''}
+    </div></fieldset>
+    <fieldset class="fs"><legend>Payment</legend><div class="paygrid">
+      ${[['card','Card','Visa, Mastercard, Amex via secure payment page'],['eft','Instant EFT','Pay straight from your bank app'],['snap','SnapScan or Zapper','Scan a QR code on your phone']].map(([v,t,d],i)=>`<label class="payopt"><input type="radio" name="pay" value="${v}" ${i===0?'checked':''}><span><b>${t}</b><small>${d}</small></span></label>`).join('')}
+    </div>${hasPlan?`<p class="note" style="margin-top:12px">Monthly service fees are collected by debit order from next month. You will set this up after payment.</p>`:''}</fieldset>
+    <label style="display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-bottom:20px"><input type="checkbox" id="oTerms" style="width:20px;height:20px;accent-color:var(--coral);flex:none;margin-top:2px"><span>I accept the terms of service and privacy policy (POPIA).</span></label><span class="err" id="termsErr"></span>
+    <button class="btn primary block" style="min-height:56px;font-size:17px">${ic('shield',20)} Pay ${money(totals().due)} securely</button>
+    <p class="note" style="margin-top:10px;text-align:center">Demo checkout: no real payment is taken. Ready for PayFast or Yoco.</p>
+  </form>
+  <aside class="card">${summary(true)}</aside></div></div></section>`;
+};
+function orderDone(o){
+  return `<section class="band"><div class="wrap" style="max-width:720px">
+  <div class="result" style="text-align:center;display:grid;gap:14px;justify-items:center"><span style="width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center">${ic('check',36)}</span>
+  <h1 style="font-size:clamp(30px,4vw,44px)">Thank you, ${esc(o.name)}</h1><p class="lede">Order <b>${o.ref}</b> is confirmed. A summary would be emailed to ${esc(o.email)} on the live site.</p>
+  <div class="card" style="width:100%;text-align:left;display:grid;gap:8px">${o.lines.map(l=>`<div class="sumrow"><span>${esc(l)}</span></div>`).join('')}<div class="sumrow big" style="margin-top:6px"><span>Paid today</span><span>${money(o.due)}</span></div><div class="sumrow"><span>Payment reference</span><span>${o.payRef}</span></div></div>
+  ${o.install?`<p>Installation booked for <b>${esc(o.install)}</b>. Our technician will WhatsApp you the day before.</p>`:''}
+  <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn primary" href="#home" data-reset-order>Back to home</a><a class="btn ghost" href="#shop" data-reset-order>Keep shopping</a></div></div>
+  <p class="note" style="text-align:center;margin-top:12px">Demo order: nothing was charged and no email was sent.</p></div></section>`;
+}
+
+/* ---------- cart ---------- */
+function saveCart(){ store.set('venntel.cart', S.cart); renderCartBtn(true); renderDrawer(); }
+function addProduct(id){ const it = S.cart.find(i=>i.kind==='product'&&i.id===id); it ? it.qty++ : S.cart.push({kind:'product', id, qty:1}); saveCart(); toast(`${prodById(id).name} added to cart`); }
+function addPlan(id){
+  const p = planById(id);
+  S.cart = S.cart.filter(i => i.kind!=='plan'); S.cart.push({kind:'plan', id, qty:1}); saveCart();
+  toast(`${p.name} added. One plan per address.`); openDrawer();
+}
+function lineOf(i){ return i.kind==='plan' ? {...planById(i.id), monthly:true} : prodById(i.id); }
+function totals(){
+  let once = 0, monthly = 0, setup = 0;
+  S.cart.forEach(i => { const l = lineOf(i); if(i.kind==='plan'){ monthly += l.price; setup += l.setup||0 } else once += l.price * i.qty; });
+  const hwOnly = once;
+  const delivery = S.cart.some(i=>i.kind==='product' && prodById(i.id).cat!=='install') && hwOnly < CONFIG.delivery.freeOver ? CONFIG.delivery.fee : 0;
+  return {once, monthly, setup, delivery, due: once + monthly + setup + delivery};
+}
+function summary(full){
+  const t = totals();
+  return `<h3 style="margin-bottom:12px">Order summary</h3>${S.cart.map(i=>{const l=lineOf(i);return `<div class="ci"><div class="th">${i.kind==='plan'?techArt(l.tech):prodArt(l.art)}</div><div><b>${esc(l.name)}</b><small>${i.kind==='plan'?money(l.price)+' per month':`${i.qty} × ${money(l.price)}`}</small></div><b>${money(i.kind==='plan'?l.price:l.price*i.qty)}</b></div>`}).join('')}
+  <div style="display:grid;gap:8px;margin-top:16px">
+  ${t.once?`<div class="sumrow"><span>Hardware and services</span><span>${money(t.once)}</span></div>`:''}
+  ${t.monthly?`<div class="sumrow"><span>First month of service</span><span>${money(t.monthly)}</span></div>`:''}
+  ${t.setup?`<div class="sumrow"><span>Once-off installation</span><span>${money(t.setup)}</span></div>`:''}
+  ${t.once?`<div class="sumrow"><span>Delivery</span><span>${t.delivery?money(t.delivery):'Free'}</span></div>`:''}
+  <div class="sumrow big" style="border-top:1px solid var(--line);padding-top:10px"><span>Due today</span><span>${money(t.due)}</span></div>
+  ${t.monthly?`<div class="sumrow note"><span>Then monthly</span><span>${money(t.monthly)}</span></div>`:''}
+  <p class="note">All prices include 15% VAT.</p></div>`;
+}
+function renderCartBtn(bump){
+  const n = S.cart.reduce((s,i)=>s+i.qty,0);
+  $('#cartBtn').innerHTML = ic('cart') + (n?`<span class="badge ${bump?'pop':''}">${n}</span>`:'');
+}
+function renderDrawer(){
+  const d = $('#drawer');
+  if(!S.cart.length){ d.innerHTML = `<header><h3>Your cart</h3><button class="iconbtn" data-close-drawer aria-label="Close cart">${ic('close')}</button></header><div class="items empty"><span style="color:var(--coral)">${ic('cart',44)}</span><b>Your cart is empty</b><p class="note">Pick a plan or browse the shop.</p><a class="btn primary" href="#coverage" data-close-drawer>Find a plan</a><a class="btn ghost" href="#shop" data-close-drawer>Visit the shop</a></div>`; return; }
+  const t = totals();
+  d.innerHTML = `<header><h3>Your cart</h3><button class="iconbtn" data-close-drawer aria-label="Close cart">${ic('close')}</button></header>
+  <div class="items">${S.cart.map((i,ix)=>{const l=lineOf(i);return `<div class="ci"><div class="th">${i.kind==='plan'?techArt(l.tech):prodArt(l.art)}</div><div><b>${esc(l.name)}</b><small>${i.kind==='plan'?`${TECH[l.tech].label} plan, ${money(l.price)} pm`:money(l.price)+' each'}</small><br>${i.kind==='product'?`<span class="qty"><button data-qty="${ix}:-1" aria-label="Decrease">${ic('minus',16)}</button><span>${i.qty}</span><button data-qty="${ix}:1" aria-label="Increase">${ic('plus',16)}</button></span>`:''}</div><button class="iconbtn" style="border:0" data-rm="${ix}" aria-label="Remove">${ic('trash',18)}</button></div>`}).join('')}
+  ${!S.cart.some(i=>i.kind==='plan')?`<div class="card" style="margin-top:16px;padding:16px"><b>Need a connection too?</b><p class="note">Check what is available at your address.</p><a href="#coverage" class="linkbtn" data-close-drawer>Check coverage</a></div>`:''}
+  ${S.cart.some(i=>i.kind==='plan')&&!S.cart.some(i=>i.id==='micro-ups')?`<div class="card" style="margin-top:16px;padding:16px;display:flex;gap:12px;align-items:center;justify-content:space-between"><span><b>Beat load-shedding</b><br><span class="note">Micro UPS, ${money(299)}</span></span><button class="btn ghost sm" data-add="micro-ups">Add</button></div>`:''}</div>
+  <footer>${t.once?`<div class="sumrow"><span>Hardware and services</span><span>${money(t.once)}</span></div>`:''}${t.monthly?`<div class="sumrow"><span>Monthly service</span><span>${money(t.monthly)} pm</span></div>`:''}${t.setup?`<div class="sumrow"><span>Once-off install</span><span>${money(t.setup)}</span></div>`:''}${t.delivery?`<div class="sumrow"><span>Delivery</span><span>${money(t.delivery)}</span></div>`:''}
+  <div class="sumrow big"><span>Due today</span><span>${money(t.due)}</span></div><a class="btn primary block" href="#checkout" data-close-drawer>Checkout</a></footer>`;
+}
+function openDrawer(){ renderDrawer(); $('#drawer').classList.add('on'); $('#scrim').classList.add('on'); }
+function closeDrawer(){ $('#drawer').classList.remove('on'); $('#scrim').classList.remove('on'); }
+
+/* ---------- payments: swap the provider in CONFIG.payments ---------- */
+const Payments = {
+  mock: { async pay(order){ await sleep(1800); return {ok:true, ref:'DEMO-'+Math.random().toString(36).slice(2,8).toUpperCase()}; } },
+  // PayFast: POST a form to https://www.payfast.co.za/eng/process with merchant_id, merchant_key,
+  // amount, item_name, return_url, cancel_url, notify_url and a server-side MD5 signature.
+  payfast: { async pay(order){ throw new Error('PayFast not configured yet'); } },
+  // Yoco: create a checkout on your server (POST https://payments.yoco.com/api/checkouts) and redirect to redirectUrl.
+  yoco: { async pay(order){ throw new Error('Yoco not configured yet'); } }
+};
+
+/* ---------- validation ---------- */
+const V = {
+  req: v => v.trim() ? '' : 'Required',
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Enter a valid email',
+  phone: v => /^(\+27|0)[1-9]\d{8}$/.test(v.replace(/[\s-]/g,'')) ? '' : 'Enter a South African number, e.g. 082 555 0123',
+  code: v => /^\d{4}$/.test(v.trim()) ? '' : '4-digit postal code',
+  id: v => /^\d{13}$/.test(v.replace(/\s/g,'')) || /^[A-Za-z0-9]{6,12}$/.test(v.trim()) ? '' : '13-digit SA ID or passport number'
+};
+function check(rules){
+  let first = null;
+  for(const [id, fn] of rules){ const el = document.getElementById(id); if(!el) continue; const m = fn(el.value); el.classList.toggle('bad', !!m); const e = el.parentElement.querySelector('.err'); if(e) e.textContent = m; if(m && !first) first = el; }
+  if(first) first.focus();
+  return !first;
+}
+
+/* ---------- chatbot: rule-based now; swap Assistant.reply for an LLM call later ---------- */
+const STOP = new Set('a an the is are do does i my me you your we our to of in on for and or it can how what when where which with be at by this that there have has will'.split(' '));
+const Assistant = {
+  // Later: return (await fetch('/api/chat',{method:'POST',body:JSON.stringify({history, context:{FAQ, PLANS, AREAS}})})).json()
+  async reply(text, history){
+    const n = norm(text);
+    const area = AREAS.find(a => n.includes(a.key)) || (/(cover|available|area|suburb)/.test(n) ? findArea(n.replace(/.*\b(in|at|for)\b /,'')) : null);
+    if(area){ const av = techAvail(area); const list = Object.keys(av).filter(k=>av[k]).map(k=>TECH[k].label);
+      return {html:`Good news: in <b>${esc(area.name)}</b> we offer ${list.join(', ')}. Plans start from ${money(Math.min(...plansFor(area).map(p=>p.price)))} pm. <button class="linkbtn" data-cov="${esc(area.name)}">See plans for ${esc(area.name)}</button>`}; }
+    if(/^(hi|hello|hey|howzit|good (morning|afternoon|evening)|molo|sawubona)\b/.test(n)) return {html:`Hi there! I can help with plans, prices, coverage, installations and load-shedding. What would you like to know?`};
+    if(/(human|agent|person|consultant|call me|speak to)/.test(n)) return {html:`Of course. WhatsApp us on <b>${B.whatsapp}</b>, call <b>${B.phone}</b>, or <a href="#contact">leave your details</a> and we will call you back.`};
+    if(/(price|cost|cheap|how much|package|plan)/.test(n)){ const t = ['fibre','lte','g5','wireless'].find(k => n.includes(k==='g5'?'5g':k==='wireless'?'wireless':k));
+      const ks = t ? [t] : Object.keys(PLANS);
+      return {html:ks.map(k=>`<b>${TECH[k].label}</b>: ${PLANS[k].map(p=>`${p.speed} Mbps ${money(p.price)}`).join(', ')}`).join('<br>') + `<br><a href="#services">Compare all plans</a>`}; }
+    const words = n.split(' ').filter(w => w.length > 2 && !STOP.has(w));
+    let best = null, score = 0;
+    FAQ.forEach(f => { const hay = ' '+norm(f.q+' '+f.k)+' '; let s = 0; words.forEach(w => { if(hay.includes(' '+w+' ')) s += 2; else if(hay.includes(w.slice(0, Math.max(4, w.length-2)))) s += 1; }); if(s > score){ score = s; best = f; } });
+    if(best && score >= 2) return {html:`${esc(best.a)}`, followups:FAQ.filter(f=>f.cat===best.cat && f!==best).slice(0,2).map(f=>f.q)};
+    return {html:`I am not sure about that one yet. Try asking about coverage in your suburb, prices, installation times or load-shedding. Or <a href="#contact">message our team</a>.`};
+  }
+};
+const chatHistory = [];
+function addMsg(who, html){ const m = document.createElement('div'); m.className = 'msg '+who; m.innerHTML = html; $('#msgs').appendChild(m); $('#msgs').scrollTop = 1e6; return m; }
+function setQuick(list){ $('#quick').innerHTML = list.map(q=>`<button type="button" data-ask="${esc(q)}">${esc(q)}</button>`).join(''); }
+async function ask(text){
+  if(!text.trim()) return;
+  addMsg('me', esc(text)); chatHistory.push({role:'user', content:text}); setQuick([]);
+  const t = addMsg('bot', '<span class="typing"><i></i><i></i><i></i></span>');
+  const [r] = await Promise.all([Assistant.reply(text, chatHistory), sleep(650)]);
+  t.innerHTML = r.html; chatHistory.push({role:'assistant', content:r.html});
+  $('#msgs').scrollTop = 1e6;
+  setQuick(r.followups || ['Check coverage in Observatory','Fibre prices','Talk to a person']);
+}
+function openChat(){ $('#chat').classList.remove('off'); $('#chatFab').innerHTML = ic('close',26); setTimeout(()=>$('#chatIn').focus(), 250); }
+function closeChat(){ $('#chat').classList.add('off'); $('#chatFab').innerHTML = ic('chat',26); }
+
+/* ---------- toast + modal ---------- */
+let tt;
+function toast(msg){ const t = $('#toast'); t.innerHTML = ic('check',18) + esc(msg); t.classList.add('on'); clearTimeout(tt); tt = setTimeout(()=>t.classList.remove('on'), 2400); }
+function viewProduct(id){
+  const p = prodById(id);
+  $('#layer').innerHTML = `<div class="overlay" data-close-layer><div class="modal" role="dialog" aria-label="${esc(p.name)}"><div class="pic">${prodArt(p.art)}</div><div class="body"><div style="display:flex;justify-content:space-between;gap:10px"><span class="note">${CATS[p.cat]}</span><button class="iconbtn" data-close-layer aria-label="Close">${ic('close')}</button></div><h2 style="font-size:28px">${esc(p.name)}</h2><p class="lede" style="font-size:16px">${esc(p.blurb)}</p><ul class="ticks">${(p.cat==='install'?['Done by our own technicians','Tested before we leave','Booked at checkout']:['In stock in Cape Town','Delivered in 1 to 3 working days','Full manufacturer warranty']).map(t=>`<li>${ic('check',18)}<span>${t}</span></li>`).join('')}</ul><div class="price" style="font-size:30px;font-weight:800">${money(p.price)}${p.was?`<span class="was" style="text-decoration:line-through;color:var(--muted);font-size:16px;margin-left:8px">${money(p.was)}</span>`:''}</div><button class="btn primary block" data-add="${p.id}" data-close-layer>${ic('cart',18)} Add to cart</button></div></div></div>`;
+}
+
+/* ---------- search suggestions ---------- */
+function wireSearch(form){
+  const input = form.querySelector('input'), box = form.querySelector('.sugg');
+  let act = -1;
+  const show = () => {
+    const n = norm(input.value);
+    const l = n ? AREAS.filter(a => a.key.includes(n)).slice(0,6) : [];
+    act = -1; box.hidden = !l.length;
+    box.innerHTML = l.map(a=>`<button type="button" data-cov="${esc(a.name)}"><span>${esc(a.name)}</span><small>${esc(a.region)}</small></button>`).join('');
+  };
+  input.addEventListener('input', show);
+  input.addEventListener('keydown', e => {
+    const b = [...box.querySelectorAll('button')]; if(!b.length || box.hidden) return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){ e.preventDefault(); act = (act + (e.key==='ArrowDown'?1:-1) + b.length) % b.length; b.forEach((x,i)=>x.classList.toggle('act', i===act)); }
+    if(e.key==='Enter' && act>=0){ e.preventDefault(); b[act].click(); }
+    if(e.key==='Escape') box.hidden = true;
+  });
+  input.addEventListener('blur', () => setTimeout(()=>box.hidden = true, 150));
+  form.addEventListener('submit', e => { e.preventDefault(); goCoverage(input.value); });
+}
+function goCoverage(q){
+  S.covQuery = q.trim();
+  if(location.hash === '#coverage'){ $('#covOut').innerHTML = coverageResult(); const i = $('#covQ'); if(i) i.value = S.covQuery; $('#covOut').scrollIntoView({behavior:'smooth', block:'start'}); }
+  else location.hash = 'coverage';
+}
+
+/* ---------- router ---------- */
+const NAV = [['home','Home'],['about','About'],['services','Services'],['shop','Shop'],['coverage','Coverage'],['faq','FAQ'],['contact','Contact']];
+function route(){
+  let r = (location.hash || '#home').slice(1);
+  if(!PAGES[r]) r = 'home';
+  if(r !== 'checkout') S.lastOrder = null;
+  $('#app').innerHTML = PAGES[r]();
+  document.querySelectorAll('nav.main a').forEach(a => a.classList.toggle('on', a.dataset.r === r));
+  $('#nav').classList.remove('open');
+  document.querySelectorAll('form.search[data-search]').forEach(wireSearch);
+  window.scrollTo({top: 0, behavior: 'instant'});
+  if(r === 'coverage' && S.covQuery) setTimeout(()=>$('#covOut')?.scrollIntoView({behavior:'smooth'}), 350);
+  if(S.pendingJump){ const el = document.getElementById(S.pendingJump); S.pendingJump = null; if(el) setTimeout(()=>el.scrollIntoView({behavior:'smooth'}), 100); }
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,a,[data-close-layer]'); if(!t) return;
+  const d = t.dataset;
+  if(d.add){ e.preventDefault(); addProduct(d.add); }
+  if(d.addPlan){ addPlan(d.addPlan); }
+  if(d.view){ viewProduct(d.view); }
+  if(d.cov){ e.preventDefault(); closeChatIfMobile(); goCoverage(d.cov); }
+  if(d.tab){ S.planTab = d.tab; document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on', b.dataset.tab===d.tab)); const g = $('#homePlans'); if(g){ g.innerHTML = PLANS[d.tab].map(p=>planCard({...p,tech:d.tab})).join(''); g.animate?.([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'}); } }
+  if(d.plansTab){ S.planTab = d.plansTab; S.pendingJump = 'homePlans'; location.hash = 'home'; }
+  if(d.gotoSvc){ e.preventDefault(); S.pendingJump = 'svc-'+d.gotoSvc; location.hash === '#services' ? route() : (location.hash = 'services'); }
+  if(d.jump){ document.getElementById(d.jump)?.scrollIntoView({behavior:'smooth'}); }
+  if(d.cat){ S.shopCat = d.cat; S.shopQ = ''; route(); }
+  if(d.shopcat){ S.shopCat = d.shopcat; }
+  if(d.faqcat){ S.faqCat = d.faqcat; document.querySelectorAll('[data-faqcat]').forEach(b=>b.classList.toggle('on', b.dataset.faqcat===d.faqcat)); $('#faqList').innerHTML = faqList(); }
+  if(d.qty){ const [ix, dv] = d.qty.split(':').map(Number); S.cart[ix].qty += dv; if(S.cart[ix].qty < 1) S.cart.splice(ix,1); saveCart(); }
+  if(d.rm){ S.cart.splice(+d.rm, 1); saveCart(); if(location.hash==='#checkout') route(); }
+  if('closeDrawer' in d) closeDrawer();
+  if('closeLayer' in d && (e.target === t || t.tagName === 'BUTTON')) $('#layer').innerHTML = '';
+  if('resetOrder' in d) S.lastOrder = null;
+  if('openchat' in d) openChat();
+  if(d.ask) ask(d.ask);
+});
+function closeChatIfMobile(){ if(innerWidth < 600) closeChat(); }
+document.addEventListener('input', e => {
+  if(e.target.id === 'shopQ'){ S.shopQ = e.target.value; const g = $('#prodGrid'); const pos = e.target.selectionStart; route(); const i = $('#shopQ'); i.focus(); i.setSelectionRange(pos,pos); }
+  if(e.target.id === 'faqQ'){ S.faqQ = e.target.value; $('#faqList').innerHTML = faqList(); }
+});
+document.addEventListener('change', e => { if(e.target.id === 'shopSort'){ S.shopSort = e.target.value; route(); } });
+document.addEventListener('keydown', e => { if(e.key === 'Escape'){ closeDrawer(); $('#layer').innerHTML = ''; } });
+document.addEventListener('submit', async e => {
+  if(e.target.id === 'contactForm'){
+    e.preventDefault();
+    if(!check([['cName',V.req],['cPhone',V.phone],['cEmail',V.email],['cMsg',V.req]])) return;
+    const ok = $('#contactOk'); e.target.querySelector('.formgrid').hidden = true; ok.hidden = false;
+    ok.innerHTML = `<div class="okbox"><h3>Thanks, ${esc($('#cName').value.split(' ')[0])}. Your enquiry is captured.</h3><p style="margin-top:8px">On the live site this goes straight to the sales inbox and WhatsApp. In this demo nothing is sent.</p><button type="button" class="btn ghost" style="margin-top:14px" id="cAgain">Send another</button></div>`;
+    $('#cAgain').onclick = () => route();
+  }
+  if(e.target.id === 'coForm'){
+    e.preventDefault();
+    const rules = [['oFirst',V.req],['oLast',V.req],['oEmail',V.email],['oPhone',V.phone],['oId',V.id],['oStreet',V.req],['oSuburb',V.req],['oCode',V.code]];
+    const okFields = check(rules);
+    const terms = $('#oTerms').checked; $('#termsErr').textContent = terms ? '' : 'Please accept the terms to continue';
+    if(!okFields || !terms) return;
+    const t = totals();
+    $('#layer').innerHTML = `<div class="overlay"><div class="box"><div class="spin"></div><h3>Connecting to secure payment…</h3><p class="note">Demo mode. In production this hands over to ${CONFIG.payments.provider==='mock'?'PayFast or Yoco':CONFIG.payments.provider}.</p></div></div>`;
+    try{
+      const res = await (Payments[CONFIG.payments.provider] || Payments.mock).pay({amount:t.due, items:S.cart});
+      const area = findArea($('#oSuburb').value);
+      const d = $('#oDate'); const slot = $('#oSlot');
+      S.lastOrder = {ref:'VNT-'+String(Date.now()).slice(-6), payRef:res.ref, name:$('#oFirst').value.trim(), email:$('#oEmail').value.trim(), due:t.due,
+        lines:S.cart.map(i=>{const l=lineOf(i);return i.kind==='plan'?`${l.name} (${money(l.price)} pm)`:`${i.qty} × ${l.name}`}),
+        install: d ? new Date(d.value).toLocaleDateString('en-ZA',{weekday:'long',day:'numeric',month:'long'}) + ', ' + slot.value.split(',')[0].toLowerCase() + (area?` in ${area.name}`:'') : null};
+      S.cart = []; saveCart(); $('#layer').innerHTML = ''; route();
+    }catch(err){ $('#layer').innerHTML = `<div class="overlay" data-close-layer><div class="box"><h3>Payment could not start</h3><p class="note">${esc(err.message)}</p><button class="btn primary" data-close-layer>Try again</button></div></div>`; }
+  }
+});
+$('#chatForm').addEventListener('submit', e => { e.preventDefault(); const v = $('#chatIn').value; $('#chatIn').value = ''; ask(v); });
+$('#chatFab').onclick = () => $('#chat').classList.contains('off') ? openChat() : closeChat();
+$('#chatClose').onclick = closeChat;
+$('#cartBtn').onclick = openDrawer;
+$('#scrim').onclick = closeDrawer;
+$('#menuBtn').onclick = () => $('#nav').classList.toggle('open');
+
+/* ---------- boot ---------- */
+const markSvg = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">${P.wireless}</svg>`;
+$('#logo').innerHTML = (B.logoSvg || `<span class="mark">${markSvg}</span>`) + `<span>${esc(B.name)} <small>${esc(B.descriptor)}</small></span>`;
+$('#nav').innerHTML = NAV.map(([r,l])=>`<a href="#${r}" data-r="${r}">${l}</a>`).join('');
+$('#menuBtn').innerHTML = ic('menu');
+$('#chatFab').innerHTML = ic('chat',26);
+$('#chatClose').innerHTML = ic('close');
+$('#chatAv').innerHTML = markSvg;
+$('#chatName').textContent = B.name + ' Assist';
+$('#chatSend').innerHTML = ic('send',20);
+$('#footer').innerHTML = `<div class="wrap"><div class="cols">
+  <div><a class="logo" href="#home"><span class="mark">${markSvg}</span><span>${esc(B.name)}</span></a><p style="margin-top:14px;max-width:34ch">Fibre, LTE, 5G and fixed wireless across Cape Town, installed by our own team.</p><p style="margin-top:14px"><b style="color:#fff">${B.whatsapp}</b> WhatsApp<br>${B.email}</p></div>
+  <div><h4>Internet</h4>${Object.entries(TECH).map(([k,v])=>`<a href="#services" data-goto-svc="${k}">${v.label}</a>`).join('')}<a href="#coverage">Coverage map</a></div>
+  <div><h4>Company</h4><a href="#about">About us</a><a href="#shop">Shop</a><a href="#faq">Help Centre</a><a href="#contact">Contact</a></div>
+  <div><h4>Visit</h4><p style="font-size:15px">${B.address}</p><p style="font-size:15px;margin-top:10px">${B.hours}</p></div>
+</div><div class="base"><span>© ${new Date().getFullYear()} ${esc(B.name)}. ${B.regNo}. Prices include VAT.</span><span>Demo site: sample prices, coverage and copy.</span></div></div>`;
+document.documentElement.style.setProperty('--starop', '0');
+const darkQ = matchMedia('(prefers-color-scheme: dark)');
+const setStars = () => { const th = document.documentElement.dataset.theme; const dark = th ? th==='dark' : darkQ.matches; document.documentElement.style.setProperty('--starop', dark ? '1' : '0'); };
+setStars(); darkQ.addEventListener?.('change', setStars);
+new MutationObserver(setStars).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+renderCartBtn(false);
+renderDrawer();
+addMsg('bot', `Hi! I am the ${esc(B.name)} assistant. Ask me about coverage in your suburb, prices, installations or load-shedding.`);
+setQuick(['Is Rondebosch covered?','How much is fibre?','How long does installation take?','Load-shedding backup']);
+addEventListener('hashchange', route);
+route();
+}
+</script>
+</body>
+</html>
